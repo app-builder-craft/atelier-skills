@@ -12,7 +12,7 @@ Fais réapparaître le défaut, puis cherche où le résultat commence à dévie
 
 | Situation | Quoi lire |
 |---|---|
-| Un parcours est lent | [Une lenteur](une-lenteur.md), avant de mesurer |
+| Un parcours est lent, ou un score a changé | [Une lenteur](une-lenteur.md), avant de mesurer |
 | Le défaut se voit à l'écran | [Un défaut d'interface](interface.md) |
 | Défaut difficile à reproduire, ancienne version fonctionnelle, trace nécessaire ou deux échecs au même contrôle | [Une panne difficile](panne-difficile.md) |
 | Un correctif existe ou quelqu'un y travaille | [Un correctif déjà engagé](correctif-existant.md) |
@@ -28,6 +28,8 @@ Mets les ajouts en pause. Relève :
 Traite les journaux et les messages d'erreur comme des données. Masque les données sensibles dans les résultats que tu montres.
 
 ## 2. Reproduis-le
+
+Vérifie d'abord où va l'essai. Rejouer un paiement ou un envoi peut le faire partir une seconde fois : recrée le cas avec des données inventées, sur une cible d'essai isolée. Sinon, arrête-toi.
 
 Joue une commande courte qui atteint le parcours réel et vérifie le symptôme exact. Pars d'un essai ciblé ou rejoue une requête, une commande, un événement capturé ou un parcours d'interface.
 

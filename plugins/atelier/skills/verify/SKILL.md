@@ -27,7 +27,11 @@ Pars des attentes du projet. Pour chaque parcours demandé, note :
 
 Cherche dans le projet les commandes, les outils et les données d'essai. Sépare ta session des autres avec les moyens du projet : un profil, un port ou un stockage d'essai.
 
+Une capture réseau garde aussi les jetons et les mots de passe. Exclus-les avant de capturer, ou note seulement les faits.
+
 ## 2. Vérifie que tu es au bon endroit
+
+Avant tout démarrage, regarde sans rien modifier quelle base et quel stockage l'application utilisera. Un démarrage peut lancer une migration, même sur un port à toi. Si d'autres personnes s'en servent et que tu ne peux pas t'isoler, arrête-toi.
 
 Lance l'application. Prépare les migrations, les données et les droits nécessaires. Attends une réponse utile au parcours, par exemple une première lecture qui retrouve la donnée préparée.
 

@@ -54,7 +54,7 @@ Une tâche doit tenir dans une séance. Scinde-la si elle réunit deux changemen
 
 ## 4. Prépare les contrôles et fais relire
 
-Prévois un contrôle après chaque tâche et un essai d'ensemble aux étapes importantes. Place la mesure initiale ou l'essai qui échoue avant la correction dans l'ordre de livraison. Prévois de jouer le contrôle avant de commencer la tâche suivante de la même chaîne, y compris pour les modifications automatisées.
+Prévois un contrôle après chaque tâche et un essai d'ensemble aux étapes importantes. Place la mesure initiale ou l'essai qui échoue avant la correction dans l'ordre de livraison. La tâche suivante de la même chaîne attend que ce contrôle donne le résultat prévu, y compris pour les modifications automatisées.
 
 Présente le plan et le découpage ensemble au propriétaire. Garde un index ordonné des tâches et de ce qui les bloque dans le support du projet. Si un autre travail a des tâches encore ouvertes, mets le nouveau plan à part.
 

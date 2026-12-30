@@ -12,6 +12,6 @@ Vérifie l'ordre des migrations. Pour chacune, indique comment récupérer les d
 
 ## 3. Décide avec les preuves
 
-Si le projet suit un budget d'erreurs, tiens compte de sa consommation avant d'avancer. Présente la décision avec les mesures.
+Si le projet suit un budget d'erreurs, suspends la progression quand il se consomme plus vite que prévu. Une fois épuisé, ne livre que des corrections de fiabilité. Présente la décision avec les mesures.
 
 Au retour arrière, rejoue les mêmes vérifications pour prouver le rétablissement. Rends l'issue du retour, la version servie et la durée de surveillance restante.

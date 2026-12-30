@@ -12,7 +12,8 @@ La personne qui relit doit savoir où regarder, ce qui a été vérifié et ce q
 
 | Situation | Quoi faire |
 |---|---|
-| On te demande un état, des retours ou un suivi. | Lis [suivi.md](suivi.md). |
+| On te demande seulement un état. | Suis le début de [suivi.md](suivi.md), en lecture seule. Signale un conflit ou un contrôle rouge sans rien modifier ni relancer. |
+| On te demande de traiter des retours ou de suivre la PR. | Lis [suivi.md](suivi.md). |
 | Un contrôle échoue ou reste inconnu. | Lis [controle-rouge.md](controle-rouge.md). |
 | La PR a un conflit. | Lis [conflit.md](conflit.md) avant le reste. |
 | Il faut découper le travail ou ranger des commits. | Lis [decoupage.md](decoupage.md). |

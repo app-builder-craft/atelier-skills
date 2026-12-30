@@ -26,9 +26,9 @@ Conserve les rapports, captures et journaux d'échec utiles, après vérificatio
 
 ## 3. Éprouve la mise en service
 
-Vérifie quelles branches ou demandes déclenchent la chaîne, quels résultats bloquent la suite et qui traite un contrôle cassé. Rejoue une exécution qui doit réussir et une qui doit échouer.
+Vérifie quelles branches ou demandes déclenchent la chaîne, quels résultats bloquent la suite et qui traite un contrôle cassé. Vérifie d'abord que l'essai ne publie rien et ne touche pas la production. Si tu ne peux pas le garantir, reste en lecture seule. Rejoue ensuite une exécution qui doit réussir et une qui doit échouer.
 
-Fais passer l'artefact éprouvé par l'environnement de test puis par la voie autorisée de production. Utilise un aperçu seulement s'il sert à essayer le changement et si le projet le permet. Garde les contrôles requis et la validation humaine aux points prévus par le projet.
+Fais passer l'artefact éprouvé par l'environnement de test, puis en production seulement si on te l'a demandé. Utilise un aperçu seulement s'il sert à essayer le changement et si le projet le permet. Garde les contrôles requis et la validation humaine aux points prévus par le projet.
 
 Pour une fonction activable à part, écris qui en est responsable, quand enlever le réglage et ce qu'il doit faire dans les deux positions. Éprouve les deux positions et le retour à l'état précédent. Évite les réglages imbriqués qui rendent les combinaisons impossibles à vérifier.
 

@@ -1,6 +1,8 @@
 # Une lenteur
 
-À lire quand un parcours prend trop de temps. Ouvre cette annexe avant de mesurer.
+À lire quand un parcours prend trop de temps, ou quand un score a changé. Ouvre cette annexe avant de mesurer.
+
+Pour un score d'IA, vérifie d'abord que chaque essai a vraiment fait le travail, que l'écart tient sur plusieurs essais et modèles autorisés, et que le cas compte pour la décision.
 
 ## Choisis la mesure avant de lancer
 

@@ -9,7 +9,7 @@ Vérifie que chaque champ a un libellé et que les champs obligatoires se reconn
 Dans un dialogue, vérifie le focus à trois moments :
 
 - à l'ouverture, il va au bon contrôle.
-- pendant l'usage, il reste dans le dialogue.
+- pendant l'usage, il reste dans un dialogue modal. Pour une aide non modale, on peut revenir à la page au clavier.
 - à la fermeture, il revient au contrôle qui convient.
 
 Pour un composant interactif sur mesure, éprouve les touches prévues par son modèle d'accessibilité.

@@ -16,4 +16,6 @@ Pour une amélioration écartée par le propriétaire, consigne la décision par
 
 Réserve l'ouverture, le commentaire, l'étiquette et la fermeture à ce que le propriétaire a autorisé. Relis l'origine et la cible avant toute publication autorisée. Si l'une reste incertaine, suspends l'écriture.
 
-Prépare un seul verdict à la source. Pour un nouveau ticket, donne le symptôme, les conditions et les preuves avec le lien d'origine. Si une création dépend d'un retour à la source, prévois comment annuler ce seul ticket si le retour échoue.
+Prépare un seul verdict à la source. Pour un nouveau ticket, donne le symptôme, les conditions et les preuves avec le lien d'origine. Si une création dépend d'un retour à la source, prévois d'avance comment annuler ce seul ticket. Vérifie que le retour est arrivé. S'il a échoué, annule le ticket et vérifie l'annulation.
+
+Commence chaque ticket ou commentaire par « Texte écrit par une IA pendant le tri ».

@@ -13,7 +13,7 @@ Réalise la tâche par petits pas, l'essai d'abord.
 | Situation | Quoi faire |
 |---|---|
 | Tu as reçu un numéro de ticket | [Retrouver la tâche](cas-particuliers.md#retrouver-la-tâche) |
-| Les auteurs des essais et du code sont différents, ou la preuve est difficile à choisir | [Préparer ou transmettre l'essai](essai.md) |
+| Tu écris, modifies ou transmets un essai, ou tu hésites sur la preuve | [Préparer ou transmettre l'essai](essai.md) |
 | Les données entrent dans le programme ou changent de forme | [Faire porter les garanties par les types](types.md) |
 | Plusieurs chantiers avancent ensemble, un risque bloque la suite ou une série d'éditions se répète | [Organiser ces cas](cas-particuliers.md) |
 
@@ -47,6 +47,8 @@ Une connexion coupée ou un fichier d'essai manquant empêche de juger le compor
 
 ## 4. Fais passer le même essai
 
+Garde chaque vérification existante. Une seule raison permet d'en changer une : le besoin confirmé a changé. Cite alors ce changement.
+
 Réutilise le code qui porte déjà la règle. Enlève ce qui est prouvé inutile dans le périmètre, y compris dans les consignes et les exemples. Ajoute juste le code qui fait passer l'essai.
 
 Si deux endroits prennent la même décision, fais-la prendre à un seul et utilise son résultat aux deux endroits. Garde un appel direct tant qu'il répond au besoin.
@@ -55,7 +57,7 @@ Quand l'essai passe, fais les retouches de lisibilité une par une. Rejoue les c
 
 ## 5. Vérifie le résultat
 
-Relis le diff. Lance les contrôles prévus pour la compilation, les types et les essais existants.
+Relis le diff. Lance les contrôles prévus pour la compilation et les types, puis la suite complète des essais avant de rendre le travail. Si le projet la lance ailleurs, dis où.
 
 Si le pas traverse plusieurs parties de l'application, joue aussi le parcours complet avec `verify`.
 

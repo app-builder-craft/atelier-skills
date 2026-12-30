@@ -37,6 +37,7 @@ Pars des résultats attendus et des critères de fin du projet. En préproductio
 
 - Les contrôles du projet, la relecture et les essais de non-régression.
 - Les vérifications de sécurité, de performance et d'accessibilité utiles à chaque plateforme.
+- L'audit des dépendances, sur le fichier de verrouillage du commit candidat.
 - Les réglages, la santé du service et les guides nécessaires à l'intervention.
 
 Prépare un retour éprouvé par le chemin autorisé. Note le signal qui le déclenche, la personne qui décide, l'action, son délai et la preuve du rétablissement. Fais un essai hors production.

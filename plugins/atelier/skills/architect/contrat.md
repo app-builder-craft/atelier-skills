@@ -42,7 +42,7 @@ Rejoue le résultat final déjà enregistré pour la même intention, y compris 
 
 Lis l'état réel, compare-le à l'état voulu et applique seulement l'écart. Avant un effet externe, garde une trace durable de l'intention.
 
-Un délai dépassé laisse le résultat inconnu. Cherche si l'effet a eu lieu avant de relancer. Remets les données incomplètes dans l'état attendu.
+Un délai dépassé laisse le résultat inconnu. Cherche si l'effet a eu lieu avant de relancer. Si tu ne peux pas le savoir, ne relance pas, sauf si le destinataire garantit qu'il n'agira pas deux fois. Remets les données incomplètes dans l'état attendu.
 
 Prévois comment reconnaître un verrou abandonné, un fichier temporaire périmé ou un travail déjà pris. Pour publier un fichier complet, écris dans un fichier temporaire puis renomme-le.
 

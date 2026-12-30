@@ -13,7 +13,7 @@ Il doit pouvoir commencer la suite sans relire la conversation.
 | Situation | Quoi faire |
 |---|---|
 | Une autre session ou un autre agent prend le relais | Suis cette page. |
-| Il faut faire de la place dans une longue session | Lis aussi [contexte.md](contexte.md). |
+| L'échange devient long, le sujet change ou l'agent reprend d'anciennes conventions | Lis aussi [contexte.md](contexte.md). |
 | Le projet doit retenir une leçon durable | Lis aussi [memoire.md](memoire.md). |
 
 ## 1. Choisis le point de reprise

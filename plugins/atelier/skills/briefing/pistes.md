@@ -22,6 +22,8 @@ Pars de ce qui existe déjà dans le projet.
 
 ## Resserrer
 
+Montre toutes les pistes au propriétaire et attends sa réaction avant de réduire la liste.
+
 Garde **deux ou trois directions** vraiment différentes. Pour chacune :
 
 - **Valeur** : qui en profite, à quelle fréquence, et que fait cette personne aujourd'hui à la place ?

@@ -11,3 +11,5 @@ Vérifie que la capture montre la différence entre l'état final attendu et l'�
 ## Fais le même essai après le correctif
 
 Pour l'interface, capture l'échec avant et le résultat attendu après, chacun deux fois avec le même parcours et la même lecture d'état. Exemple : après un clic sur « Fermer », la boîte a disparu et le curseur revient sur le bouton qui l'a ouverte. Un écran capturé pendant le chargement ne montre pas ce résultat.
+
+Pour une panne qui va et vient, compare les taux sur des séries semblables, avant et après. Si deux réussites de suite arrivaient déjà avant, elles ne prouvent pas la réparation.

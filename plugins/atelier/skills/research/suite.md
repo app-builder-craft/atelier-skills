@@ -4,7 +4,9 @@
 
 ## Si la recherche est déléguée
 
-Confie la question et les limites de la recherche à un agent qui part avec un contexte neuf. Demande-lui une note sourcée. Poursuis les tâches indépendantes pendant qu'il cherche.
+Tu as reçu cette recherche en mission ? Mène-la et rends la note, sans la confier à ton tour.
+
+Tu la répartis ? Confie la question et les limites de la recherche à un agent qui part avec un contexte neuf. Demande-lui une note sourcée. Poursuis les tâches indépendantes pendant qu'il cherche.
 
 ## Si tu dois coder
 

@@ -24,7 +24,7 @@ Compare le contrat de qualité et ses contrôles aux deux révisions, y compris 
 
 Lis le code qui interprète le résultat. Distingue un passage réel, une violation et une analyse impossible ou incomplète. Un rapport vide ou invalide, ou une commande qui échoue avant d'analyser, ne suffit jamais pour conclure.
 
-Vérifie que la commande réelle réussit sur un témoin conforme, échoue sur une violation connue et signale une panne de l'analyseur. Pour un seuil de gravité, vérifie aussi un constat en dessous du seuil.
+Vérifie que la commande réelle réussit sur un témoin conforme, et qu'elle échoue aussi bien sur une violation connue que sur une panne de l'analyseur. Pour un seuil de gravité, vérifie aussi un constat en dessous du seuil.
 
 ## Quand les exigences de qualité restent à fixer
 

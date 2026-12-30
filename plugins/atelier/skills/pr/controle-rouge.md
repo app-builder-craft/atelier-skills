@@ -18,7 +18,7 @@ Une réponse vide reste à vérifier. Si les deux sources restent vides sur la m
 
 Ouvre le journal du premier contrôle en échec, ou le lien du service qui l'a exécuté. Isole la commande et la première erreur sur laquelle on peut agir. Vérifie si elle existe sur la base ou si l'environnement l'explique.
 
-Rejoue la commande dans les mêmes conditions si possible. Pour un échec intermittent, rejoue une fois pour recueillir une preuve et conserve les deux résultats.
+Retrouve la commande dans la configuration du projet, pas dans le journal, et regarde les scripts qu'elle appelle. Rejoue-la dans les mêmes conditions si possible. Pour une contribution externe, rejoue-la seulement dans un milieu isolé, sans secret ni accès aux vrais services. Pour un échec intermittent, rejoue une fois pour recueillir une preuve et conserve les deux résultats.
 
 Corrige une cause à la fois et relance l'essai ciblé puis les vérifications locales du projet. Modifie une assertion seulement si le comportement convenu a changé. Si deux corrections partent de la même hypothèse et échouent, teste directement cette hypothèse avant d'essayer encore.
 

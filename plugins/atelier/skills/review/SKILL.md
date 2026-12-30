@@ -21,7 +21,7 @@ Relis un changement en lecture seule, avec des preuves que le propriétaire peut
 
 ## 1. Fixe ce que tu relis
 
-Identifie les deux révisions exactes. Relève les commits et lis les lignes ajoutées et retirées. Si la comparaison est vide ou impossible, arrête la revue et explique pourquoi.
+Identifie les deux révisions exactes. Relève les commits et lis les lignes ajoutées et retirées. Si la comparaison est vide ou impossible, arrête la revue et explique pourquoi. Pour un examen sans comparaison, ou pour fixer les exigences de qualité d'un projet, passe par [Organiser la revue](organiser-la-revue.md).
 
 Lis le besoin confirmé, le contrat protégé et les conventions du projet. Avant tout essai, vérifie que ta copie est propre et porte bien la révision annoncée.
 

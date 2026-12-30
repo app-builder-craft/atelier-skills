@@ -11,6 +11,8 @@ Ce que l'on demande et ce que l'on veut vraiment diffèrent souvent. « Un table
 
 Il faut le propriétaire en face. S'il n'est pas là, note ce qui manque et arrête-toi.
 
+Il veut seulement éprouver une idée, hors de tout projet ? Suis les étapes 1 et 2, puis résume dans la conversation, sans écrire de fichier.
+
 ## 1. Dis ce que tu as compris
 
 En une phrase, avec tes mots : le but, et le problème derrière la demande. Ajoute ce qui te manque pour en être sûr. Cherche d'abord toi-même tout ce qui se vérifie dans le projet, le service ou la documentation. Le propriétaire répond aux **choix**, jamais aux **faits**.
@@ -32,9 +34,11 @@ Quand la solution reste ouverte, propose des pistes avant de choisir : [pistes.m
 
 ## 3. Fixe les mots
 
-Un mot vague cache deux idées. « Compte », est-ce la personne ou son abonnement ? Propose un mot par notion, et vérifie-le avec un cas limite inventé. Si le code ou le service dit autre chose que le propriétaire, montre l'écart et demande lequel a raison. Écris chaque mot fixé tout de suite, dans une partie « Les mots du projet » de `BESOIN.md`, sans détail technique.
+Un mot vague cache deux idées. « Compte », est-ce la personne ou son abonnement ? Propose un mot par notion, et vérifie-le avec un cas limite inventé. Si le code ou le service dit autre chose que le propriétaire, montre l'écart et demande lequel a raison. Écris chaque mot fixé tout de suite, dans une partie « Les mots du projet » de `BESOIN.md`, sans détail technique. Si le besoin est déjà confirmé, écris-le dans la proposition.
 
 ## 4. Écris BESOIN.md
+
+**Le fichier porte déjà un oui daté ?** Garde ce qui est en vigueur. Écris les changements à part, sous « Proposition à confirmer », et intègre-les seulement après son nouveau oui.
 
 Pars du modèle du projet. Remplis chaque partie avec les mots du propriétaire :
 

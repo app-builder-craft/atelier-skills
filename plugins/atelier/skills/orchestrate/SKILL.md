@@ -68,6 +68,8 @@ Dès que le dernier prérequis est vérifié et intégré par la personne si né
 
 Garde les pièces longues à part et transmets leur lien avec un résultat court. Borne les fichiers et les échanges par phase.
 
+Quand les changements sont réunis, rejoue le parcours complet et fais relire l'ensemble avec `review`. Deux tâches justes séparément peuvent se contredire.
+
 ## C'est fini quand
 
 - Le skill retenu correspond au résultat demandé.

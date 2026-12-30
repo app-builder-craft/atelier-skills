@@ -12,7 +12,7 @@ Dessine deux façons de ranger les données et de faire travailler les modules e
 
 | Situation | Quoi faire |
 |---|---|
-| Les contournements s'accumulent. | Lis [refonte.md](refonte.md). |
+| Un besoin nouveau change une forme existante, ou les contournements s'accumulent. | Lis [refonte.md](refonte.md). |
 | API ou opération à rejouer ou à reprendre. | Lis [contrat.md](contrat.md). |
 | Tu dois remplacer une dépendance dans les essais ou vérifier les imports TypeScript. | Lis [modules.md](modules.md). |
 | L'interface est contestée ou difficile à changer. | Utilise `challenge` si plusieurs propositions indépendantes peuvent aider. |

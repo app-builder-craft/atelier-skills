@@ -34,7 +34,7 @@ Reprends les notes de tri et relève ce que la réponse a éclairci avant de pos
 
 Cherche par le sens de la demande, le message d'erreur, le geste et la version. Cherche aussi le lien d'origine. Vérifie si la fonction existe déjà ou si le propriétaire a écarté cette idée auparavant.
 
-- **Doublon certain.** Si le déclencheur et le défaut concordent, ou si la cause commune est prouvée, propose de rattacher la récidive au ticket existant avec son lien.
+- **Doublon certain.** Si le message d'erreur est identique, si la cause commune est prouvée, ou si la fonction, le geste et le défaut concordent tous les trois, propose de rattacher la récidive au ticket existant avec son lien.
 - **Lien plausible.** Signale le rapprochement et suspends la création.
 - **Simple ressemblance.** Poursuis la recherche. Un vieux ticket clos donne une piste de régression.
 
