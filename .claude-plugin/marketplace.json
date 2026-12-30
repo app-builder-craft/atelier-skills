@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "atelier-skills",
+  "description": "Les méthodes de travail communes aux ateliers web, mobile et backend.",
+  "owner": { "name": "app-builder-craft", "url": "https://github.com/app-builder-craft" },
+  "plugins": [
+    {
+      "name": "atelier",
+      "source": "./plugins/atelier",
+      "description": "Du briefing à la mise en ligne : 23 méthodes en français."
+    }
+  ]
+}

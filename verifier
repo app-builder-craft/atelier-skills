@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Contrôle les skills livrés : format, liens, taille, règles communes et ordres interdits."""
+import json
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parent
+PLUGIN = RACINE / "plugins/atelier"
+MOTS_MAX = 800
+INTERDITS = r"--force\b|--force-with-lease|--no-verify|\bgh pr merge\b|\breset --hard\b|/Users/|/home/\w"
+erreurs = []
+
+
+def refuser(fichier, message):
+    erreurs.append(f"{fichier.relative_to(RACINE)} : {message}")
+
+
+dossiers = sorted(d for d in (PLUGIN / "skills").iterdir() if d.is_dir())
+noms = {d.name for d in dossiers}
+lisez_moi = (RACINE / "README.md").read_text(encoding="utf-8")
+origines = (PLUGIN / "ORIGINES.md").read_text(encoding="utf-8")
+
+for dossier in dossiers:
+    skill = dossier / "SKILL.md"
+    if not skill.is_file():
+        refuser(dossier, "SKILL.md manque")
+        continue
+    entete, _, corps = skill.read_text(encoding="utf-8").removeprefix("---\n").partition("\n---\n")
+    champs = dict(l.split(": ", 1) for l in entete.splitlines() if ": " in l)
+    if set(champs) != {"name", "description"}:
+        refuser(skill, "l'en-tête contient seulement name et description")
+    if champs.get("name") != dossier.name:
+        refuser(skill, "name doit être le nom du dossier")
+    if len(champs.get("description", "").split()) > 45:
+        refuser(skill, "description trop longue : elle est lue à chaque séance")
+    if "(../../REGLES.md)" not in corps[:300]:
+        refuser(skill, "la première ligne doit renvoyer aux règles communes")
+    for page, titre in ((lisez_moi, "README.md"), (origines, "ORIGINES.md")):
+        if f"`{dossier.name}`" not in page:
+            refuser(skill, f"absent de {titre}")
+    lies = set()
+    for fichier in sorted(dossier.rglob("*.md")):
+        texte = fichier.read_text(encoding="utf-8")
+        if len(texte.split()) > MOTS_MAX:
+            refuser(fichier, f"{len(texte.split())} mots, {MOTS_MAX} au plus : sortir un cas dans une annexe")
+        for ordre in sorted(set(re.findall(INTERDITS, texte))):
+            refuser(fichier, f"texte interdit : {ordre}")
+        for cible in re.findall(r"\]\((?!https?://|#)([^)#]+)", texte):
+            lies.add((fichier.parent / cible).resolve())
+            if not (fichier.parent / cible).exists():
+                refuser(fichier, f"lien mort : {cible}")
+        for cite in re.findall(r"skills? `([a-z-]+)`", texte):
+            if cite not in noms:
+                refuser(fichier, f"skill inconnu : {cite}")
+    for fichier in dossier.rglob("*"):
+        if fichier.is_file() and fichier != skill and fichier.resolve() not in lies:
+            refuser(fichier, "aucun texte n'ouvre ce fichier")
+
+for page, titre in ((lisez_moi, "README.md"), (origines, "ORIGINES.md")):
+    for nom in set(re.findall(r"^\| `([a-z-]+)`", page, re.M)) - noms:
+        erreurs.append(f"{titre} : skill absent du dépôt, {nom}")
+versions = {json.loads((PLUGIN / d / "plugin.json").read_text())["version"] for d in (".claude-plugin", ".codex-plugin")}
+if len(versions) != 1:
+    erreurs.append("les deux plugin.json doivent porter la même version")
+if shutil.which("claude") and "--sans-claude" not in sys.argv:
+    controle = subprocess.run(["claude", "plugin", "validate", "."], cwd=RACINE, capture_output=True, text=True)
+    if controle.returncode:
+        erreurs.append(controle.stdout + controle.stderr)
+
+print("\n".join(erreurs) or f"{len(dossiers)} skills vérifiés.")
+sys.exit(bool(erreurs))
