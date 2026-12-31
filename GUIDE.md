@@ -64,6 +64,10 @@ Tu choisis aussi une technologie par côté, une seule fois par projet. L'IA t'e
 
 Le site, lui, change dès qu'on le met en ligne.
 
+### Quels téléphones
+
+L'application Android demande **Android 11 ou plus récent**. C'est ton choix : cela couvre environ 88 % des téléphones Android du monde (chiffres de Google, octobre 2026). Quelqu'un qui a un téléphone plus ancien ne pourra pas l'installer. Avant une application pour un public précis, demande-toi quels téléphones ces personnes ont vraiment. Le site, lui, reste ouvert à tous.
+
 ### Un champ caché n'est pas un champ protégé
 
 Tout ce que le téléphone a reçu peut être lu par une personne habile, même si l'écran ne le montre pas.
@@ -141,6 +145,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 31 décembre 2026 | L'application mobile demande Android 11 ou plus récent. |
 | 31 décembre 2026 | Le site, l'application et le serveur vivront dans un seul projet, un dossier chacun. |
 | 31 décembre 2026 | Le serveur dit, pour chaque élément, ce que la personne peut faire dessus. |
 | 31 décembre 2026 | L'atelier du serveur s'appelle `atelier-server`. |
