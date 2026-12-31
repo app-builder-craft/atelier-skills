@@ -1,0 +1,128 @@
+# Ton guide
+
+Ce guide est pour toi, le propriétaire. Il dit quoi faire, quoi demander et quoi décider pour créer une application, sans connaître le code. L'IA a ses propres [règles](plugins/atelier/REGLES.md). Les deux avancent ensemble : quand une règle change, ce guide change aussi.
+
+Dernière mise à jour : 31 décembre 2026.
+
+## 1. Les quatre dépôts
+
+| Dépôt | À quoi il sert |
+|---|---|
+| [atelier-web](https://github.com/app-builder-craft/atelier-web) | construire le site, avec Angular ou React |
+| [atelier-mobile](https://github.com/app-builder-craft/atelier-mobile) | construire l'application Android, en Kotlin |
+| [atelier-backend](https://github.com/app-builder-craft/atelier-backend) | construire le serveur, avec Laravel, Go, ASP.NET ou Rust |
+| [atelier-skills](https://github.com/app-builder-craft/atelier-skills) | les méthodes et les règles que l'IA suit partout |
+
+## 2. Créer une application, étape par étape
+
+Avant de commencer, [prépare ton ordinateur](https://github.com/app-builder-craft/atelier-web/blob/main/docs/proprietaire/atelier.md), puis [installe ou mets à jour les skills](README.md#installer).
+
+| Étape | Ce que tu demandes | Ce que tu fais |
+|---|---|---|
+| 1. Raconter ton besoin | « Mène le briefing d'une application de suivi des prêts. » | tu réponds aux questions, puis tu dis oui à `BESOIN.md` |
+| 2. Découper le travail | « Découpe le besoin confirmé. » | tu acceptes l'ordre des tâches |
+| 3. Choisir le style | « Fais-moi essayer trois directions. » | tu choisis ce qui te plaît |
+| 4. Construire | « Répartis les tâches entre plusieurs agents. » | rien, sauf si une question d'usage apparaît |
+| 5. Essayer | « Lance l'application et montre-moi le parcours. » | tu essaies toi-même et tu dis ce qui te gêne |
+| 6. Faire relire | « Prépare la PR et suis ses contrôles. » | une personne relit et fusionne, jamais l'IA |
+| 7. Mettre en ligne | « Prépare la version et le retour en arrière. » | tu décides du moment |
+
+L'IA ne construit rien avant ton oui dans `BESOIN.md`.
+
+## 3. Avant un briefing, réfléchis à ceci
+
+- Qui va s'en servir ? Que peut faire chacun, et que ne doit-il pas pouvoir faire ?
+- Faut-il un site, une application mobile, ou les deux ?
+- Que doit savoir faire le téléphone : photo, position, micro, scanner, notifications, travail sans réseau ? L'ajouter plus tard demande une nouvelle version chez Google.
+- Quelles pages doivent pouvoir changer vite ?
+- Qu'est-ce que tu ne veux **pas** ?
+- À quoi verras-tu que c'est réussi ?
+
+Tu choisis aussi une technologie par côté, une seule fois par projet. L'IA t'en recommande une ; « oui » suffit.
+
+## 4. Qui décide quoi
+
+| Toi | L'IA, seule | Le relecteur |
+|---|---|---|
+| ce que fait l'application | le code et son organisation | la fusion |
+| qui a le droit de faire quoi | les petits détails d'écran | |
+| le style | les essais et leurs preuves | |
+| les coûts, la mise en ligne | les mises à jour techniques, qu'elle propose | |
+
+## 5. Comprendre l'essentiel
+
+### Ce qui change tout de suite, et ce qui passe par Google
+
+| Changement dans l'application mobile | Délai |
+|---|---|
+| Le menu, les droits, les données | tout de suite, le serveur suffit (en cours d'ajout, voir la partie 7) |
+| Une nouvelle page, un nouveau dessin | nouvelle version chez Google, pour l'instant |
+| Photo, micro, scanner, position | toujours une nouvelle version |
+
+Le site, lui, change dès qu'on le met en ligne.
+
+### Un champ caché n'est pas un champ protégé
+
+Tout ce que le téléphone a reçu peut être lu par une personne habile, même si l'écran ne le montre pas.
+
+- **Pour le confort**, par exemple une plaque demandée seulement à ceux qui ont un véhicule : le serveur envoie le champ, l'écran le cache.
+- **Pour un droit**, par exemple un montant réservé au chef : le serveur ne l'envoie pas du tout.
+
+Au briefing, dis simplement : « seul le chef peut voir ce montant ».
+
+### L'écran aide, le serveur décide
+
+L'écran affiche un total ou une erreur aussitôt, pour aider. Le serveur refait toujours le calcul. C'est lui qui a raison.
+
+### Quand le réseau coupe
+
+La personne garde sa page et ce qu'elle a écrit. Seul le serveur peut retirer un droit ou fermer sa session.
+
+### Natif, officiel, puis le reste
+
+L'IA prend d'abord ce que le téléphone ou le navigateur sait déjà faire, puis l'outil officiel, puis un outil d'une autre entreprise. Pour ce dernier, elle doit te montrer pourquoi les deux premiers ne suffisent pas, et comment s'en passer plus tard.
+
+## 6. Quand quelque chose ne va pas
+
+| Ce que tu vois | Ce que tu demandes |
+|---|---|
+| Un bouton ou une page ne marche pas | « Trouve la vraie cause, puis prouve la réparation. » |
+| Tu n'as pas compris une réponse | « Je n'ai pas compris, réexplique. » |
+| Une PR a une croix rouge | « Pourquoi cette PR est-elle rouge ? » |
+| Tu ne sais plus où on en est | « Où en est-on, et qu'attends-tu de moi ? » |
+| Tu doutes d'une décision | « Attaque cette décision avant qu'on la construise. » |
+| La même erreur revient | « Qu'est-ce qui nous a fait perdre du temps ? » |
+
+Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle qui n'a pas tourné n'est pas une réussite.
+
+## 7. Où en sont les ateliers
+
+| Sujet | État |
+|---|---|
+| Web, mobile et serveur, chacun de son côté | prêts à construire |
+| Menu et droits qui changent tout de suite | construit, en relecture pour les trois côtés |
+| Pages mobiles qui changent sans Google | en essai, pas encore dans l'atelier |
+| Une application complète, des trois côtés, depuis un vrai briefing | pas encore essayée |
+| Application iPhone | non, l'atelier mobile fait seulement Android |
+
+## 8. Les mots
+
+| Mot | Ce qu'il veut dire |
+|---|---|
+| Briefing | la discussion où tu expliques ton besoin |
+| `BESOIN.md` | le fichier qui garde ce que tu as demandé et ton oui |
+| Skill | une méthode écrite que l'IA suit |
+| PR | une proposition de changement, à relire avant de l'accepter |
+| Fusionner | accepter une PR, elle entre dans le projet |
+| Contrôle, ou CI | les essais que GitHub joue tout seul sur chaque PR |
+| Backend, service | le serveur : il garde les données et décide des droits |
+| Natif | fait avec les outils du téléphone lui-même |
+| Nouvelle version | l'application est refabriquée, envoyée chez Google, puis chaque personne la met à jour |
+
+## 9. Ce qui a changé pour toi
+
+| Date | Nouveauté |
+|---|---|
+| 31 décembre 2026 | Le briefing pose toutes les questions sur le téléphone et sur les trois côtés. |
+| 31 décembre 2026 | Règle écrite pour l'IA : le serveur n'envoie pas une donnée réservée à ceux qui n'y ont pas droit. |
+| 31 décembre 2026 | L'atelier front s'appelle atelier web. |

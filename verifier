@@ -62,6 +62,14 @@ for dossier in dossiers:
 for page, titre in ((lisez_moi, "README.md"), (origines, "ORIGINES.md")):
     for nom in set(re.findall(r"^\| `([a-z-]+)`", page, re.M)) - noms:
         erreurs.append(f"{titre} : skill absent du dépôt, {nom}")
+for page in ("README.md", "GUIDE.md"):
+    fichier = RACINE / page
+    if not fichier.is_file():
+        erreurs.append(f"{page} manque")
+        continue
+    for cible in re.findall(r"\]\((?!https?://|#)([^)#]+)", fichier.read_text(encoding="utf-8")):
+        if not (RACINE / cible).exists():
+            refuser(fichier, f"lien mort : {cible}")
 versions = {json.loads((PLUGIN / d / "plugin.json").read_text())["version"] for d in (".claude-plugin", ".codex-plugin")}
 if len(versions) != 1:
     erreurs.append("les deux plugin.json doivent porter la même version")
