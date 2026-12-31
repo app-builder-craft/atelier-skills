@@ -55,9 +55,11 @@ Tu choisis aussi une technologie par côté, une seule fois par projet. L'IA t'e
 
 | Changement dans l'application mobile | Délai |
 |---|---|
-| Le menu, les droits, les données | tout de suite, le serveur suffit (en cours d'ajout, voir la partie 7) |
+| Le menu et les droits | tout de suite, le serveur suffit |
 | Une nouvelle page, un nouveau dessin | nouvelle version chez Google, pour l'instant |
 | Photo, micro, scanner, position | toujours une nouvelle version |
+
+Avec Go, ASP.NET ou Rust, un droit retiré disparaît de l'écran presque aussitôt. Avec Laravel, il faut jusqu'à cinq secondes. C'est une raison possible pour choisir l'un ou l'autre au briefing.
 
 Le site, lui, change dès qu'on le met en ligne.
 
@@ -100,8 +102,8 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 | Sujet | État |
 |---|---|
 | Web, mobile et serveur, chacun de son côté | prêts à construire |
-| Menu et droits qui changent tout de suite | construit, en relecture pour les trois côtés |
-| Pages mobiles qui changent sans Google | en essai, pas encore dans l'atelier |
+| Menu et droits qui changent tout de suite | prêt, essayé sur le web et un téléphone simulé en même temps |
+| Pages mobiles qui changent sans Google | accepté, en construction |
 | Une application complète, des trois côtés, depuis un vrai briefing | pas encore essayée |
 | Application iPhone | non, l'atelier mobile fait seulement Android |
 
@@ -123,6 +125,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 31 décembre 2026 | Un droit retiré disparaît tout de suite du site et du téléphone. |
 | 31 décembre 2026 | Le briefing pose toutes les questions sur le téléphone et sur les trois côtés. |
 | 31 décembre 2026 | Règle écrite pour l'IA : le serveur n'envoie pas une donnée réservée à ceux qui n'y ont pas droit. |
 | 31 décembre 2026 | L'atelier front s'appelle atelier web. |
