@@ -83,6 +83,14 @@ Le site et l'application lisent la même réponse, donc ils ne se contredisent j
 
 L'écran affiche un total ou une erreur aussitôt, pour aider. Le serveur refait toujours le calcul. C'est lui qui a raison.
 
+### Un seul projet pour les trois côtés
+
+C'est accepté, et en construction dans les ateliers.
+
+Ton besoin, le site, l'application et le serveur vivent dans un même projet, avec un dossier chacun. Quand le serveur change, le site et l'application reçoivent le changement par une commande, jamais recopié à la main. GitHub vérifie seulement ce qui a été touché, et les trois côtés quand le changement les concerne tous.
+
+Les personnes qui n'ont pas encore mis leur application à jour continuent de s'en servir. Si garder une ancienne version coûte trop cher, c'est toi qui décides de l'arrêter.
+
 ### Quand le réseau coupe
 
 La personne garde sa page et ce qu'elle a écrit. Seul le serveur peut retirer un droit ou fermer sa session.
@@ -111,6 +119,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 | Web, mobile et serveur, chacun de son côté | prêts à construire |
 | Menu et droits qui changent tout de suite | prêt, essayé sur le web et un téléphone simulé en même temps |
 | Pages mobiles qui changent sans Google | accepté, en construction |
+| Un seul projet pour les trois côtés | accepté, en construction |
 | Une application complète, des trois côtés, depuis un vrai briefing | pas encore essayée |
 | Application iPhone | non, l'atelier mobile fait seulement Android |
 
@@ -132,6 +141,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 31 décembre 2026 | Le site, l'application et le serveur vivront dans un seul projet, un dossier chacun. |
 | 31 décembre 2026 | Le serveur dit, pour chaque élément, ce que la personne peut faire dessus. |
 | 31 décembre 2026 | L'atelier du serveur s'appelle `atelier-server`. |
 | 31 décembre 2026 | L'atelier ne crée plus de serveur Laravel. |
