@@ -16,6 +16,7 @@ Dessine deux façons de ranger les données et de faire travailler les modules e
 | API ou opération à rejouer ou à reprendre. | Lis [contrat.md](contrat.md). |
 | Tu dois remplacer une dépendance dans les essais ou vérifier les imports TypeScript. | Lis [modules.md](modules.md). |
 | Un écran montre un menu, un droit, un champ sous condition ou un calcul. | Lis [service-et-ecrans.md](service-et-ecrans.md). |
+| Tu crées un projet, tu y ajoutes un côté, ou un changement du service touche un écran. | Lis [projet.md](projet.md). |
 | Une bibliothèque, un moteur ou un service extérieur est envisagé. | Lis [outil.md](outil.md). |
 | L'interface est contestée ou difficile à changer. | Utilise `challenge` si plusieurs propositions indépendantes peuvent aider. |
 
