@@ -10,6 +10,20 @@ Le menu, les pages, les fonctions et les droits viennent du service. L'écran mo
 - N'invente ni bouton, ni menu, ni message. S'il manque quelque chose, demande.
 - Le service revérifie chaque droit à chaque demande, même si l'écran a déjà caché le bouton.
 
+## Ce que la personne peut faire sur un élément précis
+
+Un droit général ne suffit pas toujours. « Peut annuler une réservation » ne dit pas si **celle-ci** s'annule encore : cela dépend de sa date, de son état, de son auteur.
+
+**Le service envoie, avec chaque élément, la liste des actions permises à cette personne.** Exemple : `"actions": ["modifier", "annuler"]`.
+
+- L'écran montre le bouton si l'action est dans la liste. Il ne recopie jamais la condition : ni date, ni état, ni auteur.
+- Les noms sont ceux des droits du menu, les mêmes sur le web, le mobile et dans le contrat.
+- Une liste absente du contrat est un manque à signaler, pas une condition à deviner.
+- Au moment du geste, le service refait le calcul. S'il refuse parce que l'élément a changé, relis l'élément.
+- Une action impossible est cachée. Si la personne doit comprendre pourquoi, le besoin le dit et le service envoie la raison.
+
+Google Drive fait de même : chaque fichier arrive avec ce que l'on peut en faire.
+
 ## Un champ qui dépend d'une condition
 
 **Un champ caché n'est pas un champ protégé.** Tout ce que l'appareil a reçu peut être lu, affiché ou non. Pose donc une seule question : cache-t-on pour le confort, ou pour un droit ?
@@ -43,5 +57,6 @@ Un téléphone peut garder une ancienne version pendant des mois. L'application 
 
 - Sans le droit, la **réponse du service** ne contient ni le champ ni sa valeur. Regarde la réponse, pas l'écran.
 - La condition est fausse, puis vraie, puis fausse de nouveau.
+- Deux éléments côte à côte, un seul permet l'action. Puis l'élément change entre l'affichage et le geste : le service refuse, l'écran relit.
 - Un total modifié à la main est refusé ou corrigé par le service.
 - Le réseau coupe pendant la saisie : le texte reste.
