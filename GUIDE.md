@@ -8,10 +8,12 @@ Dernière mise à jour : 31 décembre 2026.
 
 | Dépôt | À quoi il sert |
 |---|---|
-| [atelier-web](https://github.com/app-builder-craft/atelier-web) | construire le site, avec Angular ou React |
+| [atelier-web](https://github.com/app-builder-craft/atelier-web) | construire le site, avec Angular **ou** React |
 | [atelier-mobile](https://github.com/app-builder-craft/atelier-mobile) | construire l'application Android, en Kotlin |
-| [atelier-backend](https://github.com/app-builder-craft/atelier-backend) | construire le serveur, avec Laravel, Go, ASP.NET ou Rust |
+| [atelier-backend](https://github.com/app-builder-craft/atelier-backend) | construire le serveur, avec Go, ASP.NET **ou** Rust |
 | [atelier-skills](https://github.com/app-builder-craft/atelier-skills) | les méthodes et les règles que l'IA suit partout |
+
+Une application emploie **un seul** outil par côté. Angular et React servent au site, jamais au téléphone : l'application Android est toujours en Kotlin. Un serveur qui existe déjà, en Laravel par exemple, continue de marcher avec le site et l'application, s'il publie son contrat.
 
 ## 2. Créer une application, étape par étape
 
@@ -58,8 +60,6 @@ Tu choisis aussi une technologie par côté, une seule fois par projet. L'IA t'e
 | Le menu et les droits | tout de suite, le serveur suffit |
 | Une nouvelle page, un nouveau dessin | nouvelle version chez Google, pour l'instant |
 | Photo, micro, scanner, position | toujours une nouvelle version |
-
-Avec Go, ASP.NET ou Rust, un droit retiré disparaît de l'écran presque aussitôt. Avec Laravel, il faut jusqu'à cinq secondes. C'est une raison possible pour choisir l'un ou l'autre au briefing.
 
 Le site, lui, change dès qu'on le met en ligne.
 
@@ -125,6 +125,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 31 décembre 2026 | L'atelier ne crée plus de serveur Laravel. |
 | 31 décembre 2026 | Un droit retiré disparaît tout de suite du site et du téléphone. |
 | 31 décembre 2026 | Le briefing pose toutes les questions sur le téléphone et sur les trois côtés. |
 | 31 décembre 2026 | Règle écrite pour l'IA : le serveur n'envoie pas une donnée réservée à ceux qui n'y ont pas droit. |
