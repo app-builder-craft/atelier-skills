@@ -1,5 +1,7 @@
 # Skills des ateliers
 
+**Tu es le propriétaire ? Commence par [ton guide](GUIDE.md).**
+
 Les méthodes de travail communes aux ateliers web, mobile et backend. Chacune tient en une page et ouvre une annexe seulement quand il le faut. Les [règles communes](plugins/atelier/REGLES.md) l’emportent sur chaque texte.
 
 ## Installer

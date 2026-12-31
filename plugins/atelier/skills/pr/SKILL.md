@@ -54,4 +54,5 @@ Demande une relecture indépendante avec `review` sur la version à présenter. 
 - Le lien ou le brouillon indique le but, le commit et le premier fichier à lire.
 - La description donne la preuve avant et après, ou précise ce qui reste non vérifié.
 - Le propriétaire connaît les effets possibles et le coût d'un retour.
+- Si le changement touche ce qu'il fait, décide ou doit comprendre, son guide change dans la même PR.
 - La relecture porte sur la version présentée, ou le bilan indique ce qui manque pour la demander.
