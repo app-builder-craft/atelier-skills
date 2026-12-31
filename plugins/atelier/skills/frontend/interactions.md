@@ -14,6 +14,8 @@ Dans un dialogue, vérifie le focus à trois moments :
 
 Pour un composant interactif sur mesure, éprouve les touches prévues par son modèle d'accessibilité.
 
+Un appui long ou un glissement a toujours un bouton visible qui fait la même chose.
+
 ## Structure, agrandissement et mouvement
 
 Associe les en-têtes de tableau aux cellules qu'ils décrivent.

@@ -16,7 +16,7 @@ Appuie les constats sur le code, la configuration et les essais défensifs du pr
 
 ### Les accès
 
-Vérifie au serveur l'identité, puis le droit sur la ressource et l'action pour chaque requête. Suis le contrat pour les refus, leur ordre et les effets interdits. Cherche une preuve dans le stockage quand un refus doit empêcher toute écriture.
+Vérifie au serveur l'identité, puis le droit sur la ressource et l'action pour chaque requête. Suis le contrat pour les refus, leur ordre et les effets interdits. Un champ caché n'est pas protégé : sans le droit, la réponse du serveur ne contient ni le champ ni sa valeur ([qui décide](../architect/service-et-ecrans.md)). Cherche une preuve dans le stockage quand un refus doit empêcher toute écriture.
 
 Vérifie la portée des jetons et, selon le mécanisme, signature, émetteur et expiration. Contrôle le hachage des mots de passe par une bibliothèque éprouvée, l'expiration des sessions, les réinitialisations à usage unique et le stockage protégé des jetons.
 
@@ -58,6 +58,6 @@ Repère le dossier qui possède le verrouillage, puis compare le manifeste, le v
 
 Vérifie que les scripts de dépendances sont bloqués avant leur première exécution, que leur source et leur version exactes sont examinées et que seules les exceptions nécessaires sont permises. Cherche une preuve de réinstallation à verrouillage inchangé.
 
-Vérifie la provenance, le nom, la maintenance, la licence et les signatures disponibles. Un audit des avis connus complète cette lecture.
+Vérifie que le natif ou l'outil officiel ne suffisait pas ([choisir un outil](../architect/outil.md)), puis la provenance, le nom, la maintenance, la licence et les signatures disponibles. Un audit des avis connus complète cette lecture.
 
 Pour un avis grave, vérifie si le code est atteint à l'exécution, à la construction, pendant les essais ou au déploiement. Propose une correction ciblée et vérifiable. Un report demande une raison et une date de réexamen.
