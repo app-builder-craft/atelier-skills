@@ -3,8 +3,9 @@
 **Confirmé par le propriétaire :** non
 
 <!-- L'IA ne construit rien tant que cette ligne ne dit pas « oui, le <date> », avec les mots du propriétaire.
-     Ce fichier dit ce que l'application fait, jamais comment elle est construite : les outils, les dossiers
-     et les essais viennent de l'atelier. -->
+     Ce fichier dit ce que l'application fait, jamais comment elle est construite : les dossiers, les
+     bibliothèques et les essais viennent de l'atelier. Seule la technologie de chaque côté est un choix
+     du propriétaire, écrit dans « Décisions prises ». -->
 
 ## Pour qui, et pourquoi
 
@@ -15,6 +16,22 @@ Qui s'en sert, dans quelle situation, et ce que cela change pour eux.
 | Personne | Peut | Ne peut pas |
 | -------- | ---- | ----------- |
 |          |      |             |
+
+## Qui fait quoi, côté par côté
+
+Une ligne par fonction. Écrire « rien » plutôt que laisser vide.
+
+| Fonction | Web | Mobile | Service |
+| -------- | --- | ------ | ------- |
+|          |     |        |         |
+
+## Ce que le téléphone utilise
+
+Oui, non ou plus tard, pour chaque capacité : photo ou fichier, position, micro, scanner, notifications, travail sans réseau, empreinte. « Plus tard » demandera une nouvelle version.
+
+| Capacité | Oui, non, plus tard | Pour quoi faire | Si la personne refuse |
+| -------- | ------------------- | --------------- | --------------------- |
+|          |                     |                 |                       |
 
 ## Ce que l'on voit
 
