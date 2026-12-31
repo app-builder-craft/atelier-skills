@@ -10,7 +10,7 @@ Dernière mise à jour : 31 décembre 2026.
 |---|---|
 | [atelier-web](https://github.com/app-builder-craft/atelier-web) | construire le site, avec Angular **ou** React |
 | [atelier-mobile](https://github.com/app-builder-craft/atelier-mobile) | construire l'application Android, en Kotlin |
-| [atelier-backend](https://github.com/app-builder-craft/atelier-backend) | construire le serveur, avec Go, ASP.NET **ou** Rust |
+| [atelier-server](https://github.com/app-builder-craft/atelier-server) | construire le serveur, avec Go, ASP.NET **ou** Rust |
 | [atelier-skills](https://github.com/app-builder-craft/atelier-skills) | les méthodes et les règles que l'IA suit partout |
 
 Une application emploie **un seul** outil par côté. Angular et React servent au site, jamais au téléphone : l'application Android est toujours en Kotlin. Un serveur qui existe déjà, en Laravel par exemple, continue de marcher avec le site et l'application, s'il publie son contrat.
@@ -34,6 +34,7 @@ L'IA ne construit rien avant ton oui dans `BESOIN.md`.
 ## 3. Avant un briefing, réfléchis à ceci
 
 - Qui va s'en servir ? Que peut faire chacun, et que ne doit-il pas pouvoir faire ?
+- Jusqu'à quand, et sur quoi, chaque action est-elle permise ?
 - Faut-il un site, une application mobile, ou les deux ?
 - Que doit savoir faire le téléphone : photo, position, micro, scanner, notifications, travail sans réseau ? L'ajouter plus tard demande une nouvelle version chez Google.
 - Quelles pages doivent pouvoir changer vite ?
@@ -71,6 +72,12 @@ Tout ce que le téléphone a reçu peut être lu par une personne habile, même 
 - **Pour un droit**, par exemple un montant réservé au chef : le serveur ne l'envoie pas du tout.
 
 Au briefing, dis simplement : « seul le chef peut voir ce montant ».
+
+### Un bouton peut dépendre de l'élément
+
+Le serveur dit, pour chaque élément, ce que la personne peut faire dessus. La réservation de demain peut être annulée : son bouton « Annuler » apparaît. Celle d'hier ne le peut plus : elle n'a pas de bouton.
+
+Le site et l'application lisent la même réponse, donc ils ne se contredisent jamais. Au briefing, dis simplement jusqu'à quand et par qui : « on peut annuler jusqu'à la veille, seulement sa propre réservation ».
 
 ### L'écran aide, le serveur décide
 
@@ -125,6 +132,8 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 31 décembre 2026 | Le serveur dit, pour chaque élément, ce que la personne peut faire dessus. |
+| 31 décembre 2026 | L'atelier du serveur s'appelle `atelier-server`. |
 | 31 décembre 2026 | L'atelier ne crée plus de serveur Laravel. |
 | 31 décembre 2026 | Un droit retiré disparaît tout de suite du site et du téléphone. |
 | 31 décembre 2026 | Le briefing pose toutes les questions sur le téléphone et sur les trois côtés. |

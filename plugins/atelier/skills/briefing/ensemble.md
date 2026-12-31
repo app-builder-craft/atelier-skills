@@ -22,6 +22,7 @@ Vérifie ensuite que les trois colonnes se répondent :
 
 - ce qu'un côté envoie, un autre le reçoit, le montre et en contrôle le droit ;
 - le même mot, le même état et le même droit portent le même nom partout ;
+- pour chaque action, sur quels éléments elle est permise et jusqu'à quand : « annuler, jusqu'à la veille, par celui qui a réservé » ;
 - un champ caché par confort et un champ réservé à un droit sont distingués ([qui décide](../architect/service-et-ecrans.md)) ;
 - un changement fait d'un côté se voit de l'autre : dis où, et en combien de temps ;
 - quand un côté est en panne ou hors ligne, dis ce que la personne voit de l'autre.
