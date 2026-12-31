@@ -51,7 +51,7 @@ Pour chaque oui, demande aussi : que se passe-t-il si la personne **refuse** l'a
 
 ## 4. Qu'est-ce qui doit pouvoir changer sans nouvelle version ?
 
-Le menu et les droits viennent du service et changent tout de suite. Demande quelles **pages** doivent aussi changer ainsi. Restent dans l'application : la connexion, les secrets et tout ce qui touche au téléphone.
+Le menu et les droits viennent du service et changent tout de suite. Les données et les textes qu'il envoie aussi, dans un écran natif. Demande donc seulement quelles pages doivent changer de **forme**. Restent dans l'application : la connexion, les secrets et tout ce qui touche au téléphone.
 
 ## 5. Quelle technologie pour chaque côté ?
 

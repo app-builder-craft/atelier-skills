@@ -103,6 +103,12 @@ La personne garde sa page et ce qu'elle a écrit. Seul le serveur peut retirer u
 
 L'IA prend d'abord ce que le téléphone ou le navigateur sait déjà faire, puis l'outil officiel, puis un outil d'une autre entreprise. Pour ce dernier, elle doit te montrer pourquoi les deux premiers ne suffisent pas, et comment s'en passer plus tard.
 
+Dans l'application mobile, l'ordre est strict :
+
+1. **Natif**, le choix par défaut. Les données, les textes venus du serveur, le menu et les droits y changent déjà sans passer par Google.
+2. **A2UI**, l'outil de Google, seulement si la forme d'une page doit changer sans passer par Google. Il dessine avec les mêmes composants natifs.
+3. **DivKit**, d'une autre entreprise, seulement si les deux premiers ne savent pas le faire. Le besoin est écrit, et l'outil s'enlève plus tard.
+
 ## 6. Quand quelque chose ne va pas
 
 | Ce que tu vois | Ce que tu demandes |
