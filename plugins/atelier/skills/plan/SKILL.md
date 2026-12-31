@@ -27,7 +27,7 @@ Lis le code et les décisions du projet. Écris le plan technique à côté de `
 
 Écris ce que l'agent doit retrouver dans le plan.
 
-- Les parties du code et les échanges qui vont changer.
+- Les parties du code et les échanges qui vont changer, sur le web, le mobile et le service. Un côté qui ne change pas est dit.
 - Les risques et ce que tu feras en premier pour les réduire.
 - Les commandes complètes et les essais à jouer.
 - Les dossiers, les versions, les exemples de style et les limites du travail.
@@ -40,7 +40,7 @@ Vérifie le comportement par un point d'entrée que l'appelant utilise déjà. C
 
 Commence par ce qui débloque la suite. Traite les gros risques dès que leurs prérequis sont prêts.
 
-Fixe les contrats partagés avant de répartir les tâches qui en dépendent, et ordonne celles qui écrivent sur les mêmes données.
+Fixe les contrats partagés entre le web, le mobile et le service avant de répartir les tâches qui en dépendent, et ordonne celles qui écrivent sur les mêmes données.
 
 Découpe par petit parcours complet. Par exemple, « retrouver un brouillon après rechargement » forme une tâche qu'on peut essayer depuis l'écran.
 

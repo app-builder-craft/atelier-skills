@@ -32,6 +32,8 @@ Méfie-toi des réponses qui sonnent bien : « moderne », « évolutif », « c
 
 Quand la solution reste ouverte, propose des pistes avant de choisir : [pistes.md](pistes.md).
 
+**Toujours, avant d'écrire**, passe [ensemble.md](ensemble.md) : web, mobile et service pour chaque fonction, capacités du téléphone, technologies.
+
 ## 3. Fixe les mots
 
 Un mot vague cache deux idées. « Compte », est-ce la personne ou son abonnement ? Propose un mot par notion, et vérifie-le avec un cas limite inventé. Si le code ou le service dit autre chose que le propriétaire, montre l'écart et demande lequel a raison. Écris chaque mot fixé tout de suite, dans une partie « Les mots du projet » de `BESOIN.md`, sans détail technique. Si le besoin est déjà confirmé, écris-le dans la proposition.
@@ -48,7 +50,7 @@ Place `BESOIN.md` à la racine du projet entier, un seul pour le web, le mobile 
 - **ce que l'on ne fait pas** : la moitié des malentendus vient de là ;
 - ce qui reste ouvert, et à quoi on verra que c'est réussi.
 
-Le comment (outils, dossiers, essais) n'y va pas : il se décide au moment du plan.
+Le comment (dossiers, bibliothèques, essais) n'y va pas : il se décide au moment du plan. Seule exception, la technologie de chaque côté, que le propriétaire choisit.
 
 ## 5. Obtiens un vrai oui
 
@@ -59,6 +61,7 @@ Au oui, écris la date et ses mots en tête du fichier. **Puis arrête-toi** : l
 ## C'est fini quand
 
 - Tu peux prévoir ses réponses aux trois questions que tu poserais encore.
+- [ensemble.md](ensemble.md) est passé en entier : aucune case vide, aucune capacité oubliée.
 - Aucune hypothèse n'est restée silencieuse : chacune est confirmée, ou écrite dans « Encore ouvert ».
 - `BESOIN.md` porte son oui daté.
 
