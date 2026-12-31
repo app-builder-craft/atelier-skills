@@ -40,7 +40,7 @@ Un mot vague cache deux idées. « Compte », est-ce la personne ou son abonneme
 
 **Le fichier porte déjà un oui daté ?** Garde ce qui est en vigueur. Écris les changements à part, sous « Proposition à confirmer », et intègre-les seulement après son nouveau oui.
 
-Pars du modèle du projet. Remplis chaque partie avec les mots du propriétaire :
+Place `BESOIN.md` à la racine du projet entier, un seul pour le web, le mobile et le service. Pars du [modèle](modele.md), sauf si le projet en a déjà un. Remplis chaque partie avec les mots du propriétaire :
 
 - chaque personne, ce qu'elle peut faire **et ce qu'elle ne peut pas faire** ;
 - chaque parcours, du début à la fin, y compris quand cela échoue ;
