@@ -37,7 +37,7 @@ L'IA ne construit rien avant ton oui dans `BESOIN.md`.
 - Jusqu'à quand, et sur quoi, chaque action est-elle permise ?
 - Faut-il un site, une application mobile, ou les deux ?
 - Que doit savoir faire le téléphone : photo, position, micro, scanner, notifications, travail sans réseau ? L'ajouter plus tard demande une nouvelle version chez Google.
-- Quelles pages doivent pouvoir changer vite ?
+- Quelles pages mobiles doivent pouvoir changer de **forme** sans passer par Google ? Et l'un de leurs formulaires doit-il réagir pendant qu'on écrit ? Réponds dès la première version : après, il en faudra une nouvelle.
 - Qu'est-ce que tu ne veux **pas** ?
 - À quoi verras-tu que c'est réussi ?
 
@@ -111,6 +111,8 @@ Dans l'application mobile, l'ordre est strict :
 2. **A2UI**, l'outil de Google, seulement si la forme d'une page doit changer sans passer par Google. Il dessine avec les mêmes composants natifs.
 3. **DivKit**, d'une autre entreprise, seulement si les deux premiers ne savent pas le faire. Le besoin est écrit, et l'outil s'enlève plus tard.
 
+A2UI et DivKit sont **désactivés** par défaut : l'application ne les contient pas, elle reste plus légère. C'est ta réponse au briefing qui les active. Les ajouter ou les retirer ensuite demande une nouvelle version chez Google. Une fois activés, leurs pages changent sans Google.
+
 ## 6. Quand quelque chose ne va pas
 
 | Ce que tu vois | Ce que tu demandes |
@@ -154,6 +156,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 1er janvier 2027 | Le briefing te demande si des pages doivent changer sans Google, et si un formulaire doit réagir pendant qu'on écrit. |
 | 1er janvier 2027 | Une page mobile prévue pour cela peut changer sans passer par Google. |
 | 31 décembre 2026 | L'application mobile demande Android 11 ou plus récent. |
 | 31 décembre 2026 | Le site, l'application et le serveur vivront dans un seul projet, un dossier chacun. |
