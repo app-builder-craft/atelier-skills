@@ -37,12 +37,10 @@ Après la création, `./essayer` ouvre le site et le serveur ensemble sur le pos
 Le propriétaire seul crée un dépôt et change ses réglages. Donne-lui **une ligne à coller**, qui lance un fichier que tu as préparé, et dis en mots simples ce qu'elle fait.
 
 1. Vérifie toi-même ce qui va partir, sur toutes les branches : aucun secret, aucune donnée réelle, aucune adresse personnelle, aucun chemin du poste.
-2. Première ligne : créer le dépôt avec `gh repo create`, public ou privé selon « Décisions prises », envoyer `main`, donner le droit d'écrire au relecteur.
-3. Ouvre une première PR, pour que `garde` et `Projet` tournent une fois.
-4. Deuxième ligne : protéger `main`, depuis `atelier-web`, avec `bun run protect:main --projet <organisation>/<dépôt>`. Regarde d'abord le résultat de `--dry-run`.
-5. Relis les réglages sur GitHub. Ne dis pas « protégé » avant.
+2. La ligne crée le dépôt, public ou privé selon « Décisions prises », envoie `main`, donne le droit d'écrire au relecteur, puis protège `main`. Les commandes exactes sont dans `docs/agents/projet-reuni.md` d'`atelier-web`.
+3. Relis les réglages sur GitHub, puis ouvre une petite PR. `garde` et `Projet` doivent tourner tous les deux. Ne dis pas « protégé » avant.
 
-GitHub ne protège un dépôt privé qu'avec une [offre payante](https://docs.github.com/en/get-started/learning-about-github/githubs-plans). Dis-le au briefing, pas le jour de la création.
+Sans la protection, `garde` ne démarre pas dans un dépôt public, et une PR peut affaiblir ses propres contrôles. Sur l'offre gratuite, GitHub ne bloque aucune fusion dans un dépôt privé : dis-le au briefing, pas le jour de la création. [Offres](https://github.com/pricing)
 
 ## Le moteur mobile
 
