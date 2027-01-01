@@ -2,7 +2,7 @@
 
 Ce guide est pour toi, le propriétaire. Il dit quoi faire, quoi demander et quoi décider pour créer une application, sans connaître le code. L'IA a ses propres [règles](plugins/atelier/REGLES.md). Les deux avancent ensemble : quand une règle change, ce guide change aussi.
 
-Dernière mise à jour : 31 décembre 2026.
+Dernière mise à jour : 1er janvier 2027.
 
 ## 1. Les quatre dépôts
 
@@ -59,7 +59,9 @@ Tu choisis aussi une technologie par côté, une seule fois par projet. L'IA t'e
 | Changement dans l'application mobile | Délai |
 |---|---|
 | Le menu et les droits | tout de suite, le serveur suffit |
-| Une nouvelle page, un nouveau dessin | nouvelle version chez Google, pour l'instant |
+| Les données et les textes venus du serveur | tout de suite |
+| La forme d'une page prévue pour cela au briefing (A2UI) | tout de suite |
+| La forme des autres pages | une nouvelle version |
 | Photo, micro, scanner, position | toujours une nouvelle version |
 
 Le site, lui, change dès qu'on le met en ligne.
@@ -128,7 +130,8 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 |---|---|
 | Web, mobile et serveur, chacun de son côté | prêts à construire |
 | Menu et droits qui changent tout de suite | prêt, essayé sur le web et un téléphone simulé en même temps |
-| Pages mobiles qui changent sans Google | accepté, en construction |
+| Pages mobiles qui changent sans Google (A2UI) | prêt, essayé avec un vrai serveur et un téléphone simulé ; pas encore sur un vrai téléphone |
+| DivKit, pour ce que le natif et A2UI ne savent pas faire | accepté, en construction |
 | Un seul projet pour les trois côtés | accepté, en construction |
 | Une application complète, des trois côtés, depuis un vrai briefing | pas encore essayée |
 | Application iPhone | non, l'atelier mobile fait seulement Android |
@@ -151,6 +154,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 1er janvier 2027 | Une page mobile prévue pour cela peut changer sans passer par Google. |
 | 31 décembre 2026 | L'application mobile demande Android 11 ou plus récent. |
 | 31 décembre 2026 | Le site, l'application et le serveur vivront dans un seul projet, un dossier chacun. |
 | 31 décembre 2026 | Le serveur dit, pour chaque élément, ce que la personne peut faire dessus. |
