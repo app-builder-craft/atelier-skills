@@ -23,7 +23,7 @@ Avant de commencer, [prépare ton ordinateur](https://github.com/app-builder-cra
 |---|---|---|
 | 1. Raconter ton besoin | « Mène le briefing d'une application de suivi des prêts. » | tu réponds aux questions, puis tu dis oui à `BESOIN.md` |
 | 2. Découper le travail | « Découpe le besoin confirmé. » | tu acceptes l'ordre des tâches |
-| 3. Créer le projet | « Crée le projet et prépare les lignes pour GitHub. » | tu colles les deux lignes que l'IA te donne : créer, puis protéger |
+| 3. Créer le projet | « Crée le projet et prépare la ligne pour GitHub. » | tu colles la ligne que l'IA te donne, une seule fois |
 | 4. Choisir le style | « Fais-moi essayer trois directions. » | tu choisis ce qui te plaît |
 | 5. Construire | « Répartis les tâches entre plusieurs agents. » | rien, sauf si une question d'usage apparaît |
 | 6. Essayer | « Lance l'application et montre-moi le parcours. » | tu essaies toi-même et tu dis ce qui te gêne |
@@ -100,10 +100,17 @@ Les personnes qui n'ont pas encore mis leur application à jour continuent de s'
 
 ### Public ou privé, et pourquoi c'est toi qui colles la ligne
 
-- **Public** : tout le monde peut lire le code, jamais les données ni les mots de passe. La protection de GitHub est gratuite.
-- **Privé** : seules les personnes invitées lisent le code. GitHub demande une offre payante pour protéger la branche principale.
+| | Public, gratuit | Privé, gratuit | Privé, offre Team |
+|---|---|---|---|
+| Qui peut lire le code | tout le monde | les personnes invitées | les personnes invitées |
+| Les contrôles tournent | oui | oui, avec une limite par mois | oui, avec une limite plus haute |
+| Une PR rouge est bloquée | **oui** | **non** | oui |
+| L'accord du relecteur est obligatoire | **oui** | **non** | oui |
+| Prix | 0 $ | 0 $ | 4 $ par personne et par mois |
 
-Créer un dépôt et changer ses réglages engage ton compte. L'IA prépare donc la ligne, t'explique ce qu'elle fait, et c'est toi qui la colles. Il y en a deux par projet : une pour le créer, une pour le protéger.
+Prix lus sur GitHub le 1er janvier 2027. Dans tous les cas, les données et les mots de passe ne sont jamais dans le code. Public si ton code peut être lu ; privé avec l'offre Team s'il doit rester secret.
+
+Créer un dépôt et changer ses réglages engage ton compte. L'IA prépare donc la ligne, t'explique ce qu'elle fait, et c'est toi qui la colles, une seule fois par projet.
 
 ### Un moteur commun à toutes tes applications Android
 
@@ -146,7 +153,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 | Menu et droits qui changent tout de suite | prêt, essayé sur le web et un téléphone simulé en même temps |
 | Pages mobiles qui changent sans Google (A2UI) | prêt, essayé par toi sur un vrai téléphone, avec la lecture à voix haute |
 | DivKit, pour ce que le natif et A2UI ne savent pas faire | prêt, désactivé par défaut ; pas encore essayé sur un vrai téléphone |
-| Un seul projet pour les trois côtés | construit et essayé sur ton ordinateur ; pas encore sur un vrai projet GitHub |
+| Un seul projet pour les trois côtés | prêt, essayé sur un vrai dépôt GitHub : les bonnes PR passent, les mauvaises sont bloquées |
 | Une application complète, des trois côtés, depuis un vrai briefing | pas encore essayée |
 | Moteur commun aux applications Android | publié sur GitHub, version 0.1.0, essayé avec une application neuve |
 | Application iPhone | non, l'atelier mobile fait seulement Android |
@@ -169,6 +176,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 1er janvier 2027 | Les contrôles du projet sont essayés sur un vrai GitHub. Une IA ne peut pas affaiblir un contrôle pour faire passer son travail. |
 | 1er janvier 2027 | Ton guide dit comment le projet arrive sur GitHub, et le briefing te demande s'il sera public ou privé. |
 | 1er janvier 2027 | Les applications Android partagent un moteur publié. Une correction se fait une seule fois. |
 | 1er janvier 2027 | Une seule commande crée le projet avec le site, l'application et le serveur. Dis : « crée le projet à partir de mon besoin ». |
