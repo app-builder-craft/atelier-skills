@@ -23,11 +23,12 @@ Avant de commencer, [prépare ton ordinateur](https://github.com/app-builder-cra
 |---|---|---|
 | 1. Raconter ton besoin | « Mène le briefing d'une application de suivi des prêts. » | tu réponds aux questions, puis tu dis oui à `BESOIN.md` |
 | 2. Découper le travail | « Découpe le besoin confirmé. » | tu acceptes l'ordre des tâches |
-| 3. Choisir le style | « Fais-moi essayer trois directions. » | tu choisis ce qui te plaît |
-| 4. Construire | « Répartis les tâches entre plusieurs agents. » | rien, sauf si une question d'usage apparaît |
-| 5. Essayer | « Lance l'application et montre-moi le parcours. » | tu essaies toi-même et tu dis ce qui te gêne |
-| 6. Faire relire | « Prépare la PR et suis ses contrôles. » | une personne relit et fusionne, jamais l'IA |
-| 7. Mettre en ligne | « Prépare la version et le retour en arrière. » | tu décides du moment |
+| 3. Créer le projet | « Crée le projet et prépare les lignes pour GitHub. » | tu colles les deux lignes que l'IA te donne : créer, puis protéger |
+| 4. Choisir le style | « Fais-moi essayer trois directions. » | tu choisis ce qui te plaît |
+| 5. Construire | « Répartis les tâches entre plusieurs agents. » | rien, sauf si une question d'usage apparaît |
+| 6. Essayer | « Lance l'application et montre-moi le parcours. » | tu essaies toi-même et tu dis ce qui te gêne |
+| 7. Faire relire | « Prépare la PR et suis ses contrôles. » | une personne relit et fusionne, jamais l'IA |
+| 8. Mettre en ligne | « Prépare la version et le retour en arrière. » | tu décides du moment |
 
 L'IA ne construit rien avant ton oui dans `BESOIN.md`.
 
@@ -39,6 +40,7 @@ L'IA ne construit rien avant ton oui dans `BESOIN.md`.
 - Que doit savoir faire le téléphone : photo, position, micro, scanner, notifications, travail sans réseau ? L'ajouter plus tard demande une nouvelle version chez Google.
 - Quelles pages mobiles doivent pouvoir changer de **forme** sans passer par Google ? Et l'un de leurs formulaires doit-il réagir pendant qu'on écrit ? Réponds dès la première version : après, il en faudra une nouvelle.
 - Que doit dire l'application quand il n'y a plus de réseau, quand une demande est refusée, quand quelqu'un n'a plus un droit ? Ces mots sont à toi.
+- Le projet sera-t-il public ou privé sur GitHub ? Et qui relira le travail ?
 - Qu'est-ce que tu ne veux **pas** ?
 - À quoi verras-tu que c'est réussi ?
 
@@ -96,6 +98,17 @@ Ton besoin, le site, l'application et le serveur vivent dans un même projet, av
 
 Les personnes qui n'ont pas encore mis leur application à jour continuent de s'en servir. Si garder une ancienne version coûte trop cher, c'est toi qui décides de l'arrêter.
 
+### Public ou privé, et pourquoi c'est toi qui colles la ligne
+
+- **Public** : tout le monde peut lire le code, jamais les données ni les mots de passe. La protection de GitHub est gratuite.
+- **Privé** : seules les personnes invitées lisent le code. GitHub demande une offre payante pour protéger la branche principale.
+
+Créer un dépôt et changer ses réglages engage ton compte. L'IA prépare donc la ligne, t'explique ce qu'elle fait, et c'est toi qui la colles. Il y en a deux par projet : une pour le créer, une pour le protéger.
+
+### Un moteur commun à toutes tes applications Android
+
+Connexion, session, menu, droits et envois sont dans un moteur publié par l'atelier. Chaque application en déclare le numéro. Un défaut se corrige une fois, puis chaque application prend le nouveau numéro et passe par une nouvelle version chez Google. L'IA qui construit une application ne peut pas modifier ce moteur sans que cela se voie.
+
 ### Quand le réseau coupe
 
 La personne garde sa page et ce qu'elle a écrit, et l'application la prévient. Seul le serveur peut retirer un droit ou fermer sa session.
@@ -135,6 +148,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 | DivKit, pour ce que le natif et A2UI ne savent pas faire | prêt, désactivé par défaut ; pas encore essayé sur un vrai téléphone |
 | Un seul projet pour les trois côtés | construit et essayé sur ton ordinateur ; pas encore sur un vrai projet GitHub |
 | Une application complète, des trois côtés, depuis un vrai briefing | pas encore essayée |
+| Moteur commun aux applications Android | publié sur GitHub, version 0.1.0, essayé avec une application neuve |
 | Application iPhone | non, l'atelier mobile fait seulement Android |
 
 ## 8. Les mots
@@ -155,6 +169,8 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 1er janvier 2027 | Ton guide dit comment le projet arrive sur GitHub, et le briefing te demande s'il sera public ou privé. |
+| 1er janvier 2027 | Les applications Android partagent un moteur publié. Une correction se fait une seule fois. |
 | 1er janvier 2027 | Une seule commande crée le projet avec le site, l'application et le serveur. Dis : « crée le projet à partir de mon besoin ». |
 | 1er janvier 2027 | L'application prévient toujours la personne : pas de réseau, demande refusée, droit retiré. Tes essais l'ont demandé. |
 | 1er janvier 2027 | Le briefing te demande si des pages doivent changer sans Google, et si un formulaire doit réagir pendant qu'on écrit. |

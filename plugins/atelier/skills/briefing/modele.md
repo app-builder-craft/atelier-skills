@@ -41,7 +41,11 @@ Les écrans ou les réponses attendus, dans les mots du propriétaire. Le style 
 
 | Question | Choix du propriétaire | Raison |
 | -------- | --------------------- | ------ |
-|          |                       |        |
+| Le nom affiché |                |        |
+| La technologie du site, celle du serveur | |  |
+| Les pages mobiles qui changent sans Google, les formulaires qui réagissent | | |
+| Le projet sur GitHub : public ou privé | | |
+| Qui relit et fusionne |         |        |
 
 ## Ce que l'on ne fait pas
 
