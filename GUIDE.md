@@ -2,7 +2,7 @@
 
 Ce guide est pour toi, le propriétaire. Il dit quoi faire, quoi demander et quoi décider pour créer une application, sans connaître le code. L'IA a ses propres [règles](plugins/atelier/REGLES.md). Les deux avancent ensemble : quand une règle change, ce guide change aussi.
 
-Dernière mise à jour : 31 décembre 2026.
+Dernière mise à jour : 1er janvier 2027.
 
 ## 1. Les quatre dépôts
 
@@ -59,10 +59,16 @@ Tu choisis aussi une technologie par côté, une seule fois par projet. L'IA t'e
 | Changement dans l'application mobile | Délai |
 |---|---|
 | Le menu et les droits | tout de suite, le serveur suffit |
-| Une nouvelle page, un nouveau dessin | nouvelle version chez Google, pour l'instant |
+| Les données et les textes venus du serveur | tout de suite |
+| La forme d'une page prévue pour cela au briefing (A2UI) | tout de suite |
+| La forme des autres pages | une nouvelle version |
 | Photo, micro, scanner, position | toujours une nouvelle version |
 
 Le site, lui, change dès qu'on le met en ligne.
+
+### Quels téléphones
+
+L'application Android demande **Android 11 ou plus récent**. C'est ton choix : cela couvre environ 88 % des téléphones Android du monde (chiffres de Google, octobre 2026). Quelqu'un qui a un téléphone plus ancien ne pourra pas l'installer. Avant une application pour un public précis, demande-toi quels téléphones ces personnes ont vraiment. Le site, lui, reste ouvert à tous.
 
 ### Un champ caché n'est pas un champ protégé
 
@@ -99,6 +105,12 @@ La personne garde sa page et ce qu'elle a écrit. Seul le serveur peut retirer u
 
 L'IA prend d'abord ce que le téléphone ou le navigateur sait déjà faire, puis l'outil officiel, puis un outil d'une autre entreprise. Pour ce dernier, elle doit te montrer pourquoi les deux premiers ne suffisent pas, et comment s'en passer plus tard.
 
+Dans l'application mobile, l'ordre est strict :
+
+1. **Natif**, le choix par défaut. Les données, les textes venus du serveur, le menu et les droits y changent déjà sans passer par Google.
+2. **A2UI**, l'outil de Google, seulement si la forme d'une page doit changer sans passer par Google. Il dessine avec les mêmes composants natifs.
+3. **DivKit**, d'une autre entreprise, seulement si les deux premiers ne savent pas le faire. Le besoin est écrit, et l'outil s'enlève plus tard.
+
 ## 6. Quand quelque chose ne va pas
 
 | Ce que tu vois | Ce que tu demandes |
@@ -118,7 +130,8 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 |---|---|
 | Web, mobile et serveur, chacun de son côté | prêts à construire |
 | Menu et droits qui changent tout de suite | prêt, essayé sur le web et un téléphone simulé en même temps |
-| Pages mobiles qui changent sans Google | accepté, en construction |
+| Pages mobiles qui changent sans Google (A2UI) | prêt, essayé avec un vrai serveur et un téléphone simulé ; pas encore sur un vrai téléphone |
+| DivKit, pour ce que le natif et A2UI ne savent pas faire | accepté, en construction |
 | Un seul projet pour les trois côtés | accepté, en construction |
 | Une application complète, des trois côtés, depuis un vrai briefing | pas encore essayée |
 | Application iPhone | non, l'atelier mobile fait seulement Android |
@@ -141,6 +154,8 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 1er janvier 2027 | Une page mobile prévue pour cela peut changer sans passer par Google. |
+| 31 décembre 2026 | L'application mobile demande Android 11 ou plus récent. |
 | 31 décembre 2026 | Le site, l'application et le serveur vivront dans un seul projet, un dossier chacun. |
 | 31 décembre 2026 | Le serveur dit, pour chaque élément, ce que la personne peut faire dessus. |
 | 31 décembre 2026 | L'atelier du serveur s'appelle `atelier-server`. |

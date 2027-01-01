@@ -43,13 +43,15 @@ S'il y a une application mobile, passe **toute** la liste. Pour chaque ligne : o
 | Carte, appel, message, partage | vers quelle application |
 | Bluetooth, NFC, contacts, agenda, imprimante | le besoin exact, sinon non |
 
+L'atelier mobile fait des applications pour Android 11 ou plus récent. Demande quels téléphones ont vraiment les personnes visées. Si beaucoup en ont un plus ancien, dis-le au propriétaire avant de choisir le mobile.
+
 Pour chaque oui, demande aussi : que se passe-t-il si la personne **refuse** l'autorisation ? Et complète la ligne de la fonction : ce que le service reçoit, ce que le web montre.
 
 « Plus tard » est un vrai choix : préviens que l'ajout passera par une nouvelle version. S'il hésite, cherche si une fonction de la première version s'en sert vraiment : si oui, c'est oui. N'ajoute jamais une autorisation « au cas où », le magasin d'applications demande une fonction qui l'utilise.
 
 ## 4. Qu'est-ce qui doit pouvoir changer sans nouvelle version ?
 
-Le menu et les droits viennent du service et changent tout de suite. Demande quelles **pages** doivent aussi changer ainsi. Restent dans l'application : la connexion, les secrets et tout ce qui touche au téléphone.
+Le menu et les droits viennent du service et changent tout de suite. Les données et les textes qu'il envoie aussi, dans un écran natif. Demande donc seulement quelles pages doivent changer de **forme**. Restent dans l'application : la connexion, les secrets et tout ce qui touche au téléphone.
 
 ## 5. Quelle technologie pour chaque côté ?
 
