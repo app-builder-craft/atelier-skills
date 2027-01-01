@@ -42,6 +42,8 @@ L'IA ne construit rien avant ton oui dans `BESOIN.md`.
 - Que doit dire l'application quand il n'y a plus de réseau, quand une demande est refusée, quand quelqu'un n'a plus un droit ? Ces mots sont à toi.
 - En quelles langues, et laquelle par défaut ? Les messages du serveur et le menu doivent suivre aussi.
 - Le projet sera-t-il public ou privé sur GitHub ? Et qui relira le travail ?
+- Où le site et le serveur seront-ils hébergés, et qui paie ?
+- L'application ira-t-elle sur Google Play ? Ouvre le compte tôt : il coûte 25 $ une fois, et un compte personnel doit d'abord faire essayer l'application par [12 personnes pendant 14 jours](https://support.google.com/googleplay/android-developer/answer/14151465).
 - Qu'est-ce que tu ne veux **pas** ?
 - À quoi verras-tu que c'est réussi ?
 
@@ -158,6 +160,11 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 | Une application complète, des trois côtés, depuis un vrai briefing | pas encore essayée |
 | Moteur commun aux applications Android | publié sur GitHub, version 0.1.0, essayé avec une application neuve |
 | Plusieurs langues | prêt pour les textes du site et de l'application ; les textes du serveur, à construire au premier besoin |
+| Photo, position, micro, scanner, notifications | **pas encore possible** : l'atelier refuse ces autorisations, un verrou à ouvrir si ton besoin en demande |
+| Enregistrer sans réseau et envoyer plus tard | **pas encore possible** |
+| Connexion avec un compte Google ; carte, vidéo ou paiement d'un autre site dans le tien | **pas encore possible** |
+| Ajouter une bibliothèque | prêt pour le mobile ; en construction pour le site |
+| Mettre en ligne le site, le serveur et l'application | jamais encore essayé |
 | Application iPhone | non, l'atelier mobile fait seulement Android |
 
 ## 8. Les mots
@@ -178,6 +185,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 1er janvier 2027 | Ton guide dit aussi ce que les ateliers ne savent pas encore faire. |
 | 1er janvier 2027 | Le briefing te demande les langues de l'application. |
 | 1er janvier 2027 | Les contrôles du projet sont essayés sur un vrai GitHub. Une IA ne peut pas affaiblir un contrôle pour faire passer son travail. |
 | 1er janvier 2027 | Ton guide dit comment le projet arrive sur GitHub, et le briefing te demande s'il sera public ou privé. |

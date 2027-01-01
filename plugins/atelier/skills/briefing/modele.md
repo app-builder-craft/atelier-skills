@@ -27,7 +27,7 @@ Une ligne par fonction. Écrire « rien » plutôt que laisser vide.
 
 ## Ce que le téléphone utilise
 
-Oui, non ou plus tard, pour chaque capacité : photo ou fichier, position, micro, scanner, notifications, travail sans réseau, empreinte. « Plus tard » demandera une nouvelle version.
+Oui, non ou plus tard, pour chaque capacité : photo ou fichier, position, micro, scanner, notifications, travail sans réseau, empreinte. « Plus tard » demandera une nouvelle version. Pour chaque oui, vérifie que l'atelier sait le faire ; sinon, écris-le dans « Encore ouvert ».
 
 | Capacité | Oui, non, plus tard | Pour quoi faire | Si la personne refuse |
 | -------- | ------------------- | --------------- | --------------------- |
