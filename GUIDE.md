@@ -131,7 +131,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 |---|---|
 | Web, mobile et serveur, chacun de son côté | prêts à construire |
 | Menu et droits qui changent tout de suite | prêt, essayé sur le web et un téléphone simulé en même temps |
-| Pages mobiles qui changent sans Google (A2UI) | prêt, essayé par toi sur un vrai téléphone ; messages et lecture à voix haute en cours d'amélioration |
+| Pages mobiles qui changent sans Google (A2UI) | prêt, essayé par toi sur un vrai téléphone, avec la lecture à voix haute |
 | DivKit, pour ce que le natif et A2UI ne savent pas faire | prêt, désactivé par défaut ; pas encore essayé sur un vrai téléphone |
 | Un seul projet pour les trois côtés | construit et essayé sur ton ordinateur ; pas encore sur un vrai projet GitHub |
 | Une application complète, des trois côtés, depuis un vrai briefing | pas encore essayée |

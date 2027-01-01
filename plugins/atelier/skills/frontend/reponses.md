@@ -24,6 +24,7 @@ Les mots se décident au briefing ou avec le propriétaire. Ne reprends pas ceux
 - **Un message s'efface quand il n'est plus vrai**, par exemple quand la connexion revient.
 - **Une erreur se remarque** : pas seulement par sa couleur, ni par un petit texte de la même couleur que le reste.
 - **Un échec répété est annoncé à chaque fois**, même si le texte à l'écran ne change pas.
+- **« En cours » n'apparaît que si l'attente dure**, environ une seconde. Sinon il clignote et déplace la page. Le second appui, lui, est bloqué tout de suite. [Android](https://developer.android.com/reference/androidx/core/widget/ContentLoadingProgressBar) · [temps de réponse](https://www.nngroup.com/articles/response-times-3-important-limits/)
 
 ## Les essais
 
