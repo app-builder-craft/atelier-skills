@@ -38,6 +38,7 @@ L'IA ne construit rien avant ton oui dans `BESOIN.md`.
 - Faut-il un site, une application mobile, ou les deux ?
 - Que doit savoir faire le téléphone : photo, position, micro, scanner, notifications, travail sans réseau ? L'ajouter plus tard demande une nouvelle version chez Google.
 - Quelles pages mobiles doivent pouvoir changer de **forme** sans passer par Google ? Et l'un de leurs formulaires doit-il réagir pendant qu'on écrit ? Réponds dès la première version : après, il en faudra une nouvelle.
+- Que doit dire l'application quand il n'y a plus de réseau, quand une demande est refusée, quand quelqu'un n'a plus un droit ? Ces mots sont à toi.
 - Qu'est-ce que tu ne veux **pas** ?
 - À quoi verras-tu que c'est réussi ?
 
@@ -99,7 +100,7 @@ Les personnes qui n'ont pas encore mis leur application à jour continuent de s'
 
 ### Quand le réseau coupe
 
-La personne garde sa page et ce qu'elle a écrit. Seul le serveur peut retirer un droit ou fermer sa session.
+La personne garde sa page et ce qu'elle a écrit, et l'application la prévient. Seul le serveur peut retirer un droit ou fermer sa session.
 
 ### Natif, officiel, puis le reste
 
@@ -132,8 +133,8 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 |---|---|
 | Web, mobile et serveur, chacun de son côté | prêts à construire |
 | Menu et droits qui changent tout de suite | prêt, essayé sur le web et un téléphone simulé en même temps |
-| Pages mobiles qui changent sans Google (A2UI) | prêt, essayé avec un vrai serveur et un téléphone simulé ; pas encore sur un vrai téléphone |
-| DivKit, pour ce que le natif et A2UI ne savent pas faire | accepté, en construction |
+| Pages mobiles qui changent sans Google (A2UI) | prêt, essayé par toi sur un vrai téléphone ; messages et lecture à voix haute en cours d'amélioration |
+| DivKit, pour ce que le natif et A2UI ne savent pas faire | prêt, désactivé par défaut ; pas encore essayé sur un vrai téléphone |
 | Un seul projet pour les trois côtés | accepté, en construction |
 | Une application complète, des trois côtés, depuis un vrai briefing | pas encore essayée |
 | Application iPhone | non, l'atelier mobile fait seulement Android |
@@ -156,6 +157,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 1er janvier 2027 | L'application prévient toujours la personne : pas de réseau, demande refusée, droit retiré. Tes essais l'ont demandé. |
 | 1er janvier 2027 | Le briefing te demande si des pages doivent changer sans Google, et si un formulaire doit réagir pendant qu'on écrit. |
 | 1er janvier 2027 | Une page mobile prévue pour cela peut changer sans passer par Google. |
 | 31 décembre 2026 | L'application mobile demande Android 11 ou plus récent. |
