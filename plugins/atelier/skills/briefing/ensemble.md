@@ -25,7 +25,7 @@ Vérifie ensuite que les trois colonnes se répondent :
 - pour chaque action, sur quels éléments elle est permise et jusqu'à quand : « annuler, jusqu'à la veille, par celui qui a réservé » ;
 - un champ caché par confort et un champ réservé à un droit sont distingués ([qui décide](../architect/service-et-ecrans.md)) ;
 - un changement fait d'un côté se voit de l'autre : dis où, et en combien de temps ;
-- quand un côté est en panne ou hors ligne, dis ce que la personne voit de l'autre.
+- hors ligne, en panne ou sans le droit, dis ce que la personne lit.
 
 ## 3. Quelles capacités du téléphone ?
 

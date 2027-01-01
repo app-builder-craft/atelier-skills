@@ -14,6 +14,7 @@ Construis un écran web qui permet d'aller au bout d'un geste.
 |---|---|
 | Le style ou le périmètre reste à choisir | [Comparer les options](choix.md) |
 | Plusieurs composants se partagent une valeur ou l'écran anticipe la réponse du serveur | [Placer l'état](etats.md) |
+| L'écran lit ou envoie quelque chose | [Ne jamais laisser sans réponse](reponses.md) |
 | L'écran montre un menu, un droit, un champ sous condition ou un calcul | [Qui décide](../architect/service-et-ecrans.md) |
 | L'écran contient un formulaire, un dialogue, un tableau, une animation ou un contrôle sur mesure | [Essayer ces interactions](interactions.md) |
 
