@@ -49,6 +49,12 @@ L'écran calcule pour aider : un total, une date trop tôt, un texte trop court.
 - Une page retirée est quittée après avoir laissé l'écran garder un brouillon.
 - Une réponse en retard d'une ancienne session est ignorée.
 
+## Plusieurs langues
+
+Les textes de l'écran vivent dans l'application, un fichier par langue. Ceux du service doivent suivre la même langue : menu, raison d'un refus, pages publiées, courriels. L'écran annonce sa langue avec `Accept-Language` et le service répond dans la plus proche. Un droit, un code ou un identifiant ne se traduit jamais.
+
+Le moteur mobile n'envoie pas encore cette langue. Si le besoin en demande deux, ajoute-la d'abord dans `atelier-mobile`.
+
 ## Une application pas encore à jour
 
 Un téléphone peut garder une ancienne version pendant des mois. L'application annonce ce qu'elle sait lire et le service choisit la réponse. Ajoute sans casser. Retire une ancienne forme quand plus aucun appareil ne s'en sert.

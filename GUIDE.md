@@ -40,6 +40,7 @@ L'IA ne construit rien avant ton oui dans `BESOIN.md`.
 - Que doit savoir faire le téléphone : photo, position, micro, scanner, notifications, travail sans réseau ? L'ajouter plus tard demande une nouvelle version chez Google.
 - Quelles pages mobiles doivent pouvoir changer de **forme** sans passer par Google ? Et l'un de leurs formulaires doit-il réagir pendant qu'on écrit ? Réponds dès la première version : après, il en faudra une nouvelle.
 - Que doit dire l'application quand il n'y a plus de réseau, quand une demande est refusée, quand quelqu'un n'a plus un droit ? Ces mots sont à toi.
+- En quelles langues, et laquelle par défaut ? Les messages du serveur et le menu doivent suivre aussi.
 - Le projet sera-t-il public ou privé sur GitHub ? Et qui relira le travail ?
 - Qu'est-ce que tu ne veux **pas** ?
 - À quoi verras-tu que c'est réussi ?
@@ -156,6 +157,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 | Un seul projet pour les trois côtés | prêt, essayé sur un vrai dépôt GitHub : les bonnes PR passent, les mauvaises sont bloquées |
 | Une application complète, des trois côtés, depuis un vrai briefing | pas encore essayée |
 | Moteur commun aux applications Android | publié sur GitHub, version 0.1.0, essayé avec une application neuve |
+| Plusieurs langues | prêt pour les textes du site et de l'application ; les textes du serveur, à construire au premier besoin |
 | Application iPhone | non, l'atelier mobile fait seulement Android |
 
 ## 8. Les mots
@@ -176,6 +178,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 1er janvier 2027 | Le briefing te demande les langues de l'application. |
 | 1er janvier 2027 | Les contrôles du projet sont essayés sur un vrai GitHub. Une IA ne peut pas affaiblir un contrôle pour faire passer son travail. |
 | 1er janvier 2027 | Ton guide dit comment le projet arrive sur GitHub, et le briefing te demande s'il sera public ou privé. |
 | 1er janvier 2027 | Les applications Android partagent un moteur publié. Une correction se fait une seule fois. |
