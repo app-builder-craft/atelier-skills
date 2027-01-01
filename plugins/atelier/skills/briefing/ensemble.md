@@ -1,6 +1,6 @@
 # Faire marcher le web, le mobile et le service ensemble
 
-À lire à chaque briefing. Ces questions se posent au départ, parce qu'y revenir coûte cher : une capacité du téléphone ajoutée après coup demande une nouvelle version, un passage par le magasin d'applications, puis une mise à jour chez chaque personne.
+À lire à chaque briefing. Ces questions se posent au départ : une capacité du téléphone ajoutée après coup demande une nouvelle version, puis une mise à jour chez chaque personne.
 
 Pose-les toi-même, sans attendre que le propriétaire y pense. Chacune porte ta recommandation et sa raison. Regroupe-les dans le même tour. Écris seulement ce qu'il confirme.
 
@@ -43,19 +43,24 @@ S'il y a une application mobile, passe **toute** la liste. Pour chaque ligne : o
 | Carte, appel, message, partage | vers quelle application |
 | Bluetooth, NFC, contacts, agenda, imprimante | le besoin exact, sinon non |
 
-L'atelier mobile fait des applications pour Android 11 ou plus récent. Demande quels téléphones ont vraiment les personnes visées. Si beaucoup en ont un plus ancien, dis-le au propriétaire avant de choisir le mobile.
+L'application demande Android 11 ou plus récent. Demande quels téléphones ont les personnes visées ; si beaucoup en ont un plus ancien, dis-le avant de choisir le mobile.
 
 Pour chaque oui, demande aussi : que se passe-t-il si la personne **refuse** l'autorisation ? Et complète la ligne de la fonction : ce que le service reçoit, ce que le web montre.
 
-« Plus tard » est un vrai choix : préviens que l'ajout passera par une nouvelle version. S'il hésite, cherche si une fonction de la première version s'en sert vraiment : si oui, c'est oui. N'ajoute jamais une autorisation « au cas où », le magasin d'applications demande une fonction qui l'utilise.
+« Plus tard » est un vrai choix : l'ajout passera par une nouvelle version. N'ajoute jamais une autorisation « au cas où » : le magasin d'applications demande une fonction qui l'utilise.
 
 ## 4. Qu'est-ce qui doit pouvoir changer sans nouvelle version ?
 
-Le menu et les droits viennent du service et changent tout de suite. Les données et les textes qu'il envoie aussi, dans un écran natif. Demande donc seulement quelles pages doivent changer de **forme**. Restent dans l'application : la connexion, les secrets et tout ce qui touche au téléphone.
+Menu, droits, données et textes viennent du service et changent tout de suite, dans un écran natif. Pose deux questions.
+
+1. **Quelles pages doivent changer de forme sans passer par le magasin d'applications ?** S'il y en a une, A2UI est activé.
+2. **Un de ces formulaires doit-il réagir pendant qu'on écrit ?** Un champ qui apparaît, un total, un numéro mis en forme. Si un bouton « Continuer » suffit, c'est non. Sinon, DivKit est activé.
+
+Les deux s'activent dès la première version : plus tard, il en faudra une nouvelle. Écris les réponses dans « Décisions prises ». Connexion et secrets restent natifs.
 
 ## 5. Quelle technologie pour chaque côté ?
 
-Un choix par côté présent, une seule fois par projet. Lis dans le guide de chaque atelier ce qu'il couvre, et ne propose rien d'autre. Recommande d'après l'existant, l'hébergement et les personnes qui maintiendront. Si le projet existe déjà, reprends son choix sans reposer la question.
+Un choix par côté présent, une seule fois par projet. Ne propose que ce que couvre le guide de chaque atelier. Recommande d'après l'existant, l'hébergement et les personnes qui maintiendront. Si le projet existe déjà, garde son choix.
 
 Le propriétaire répond « oui » ou choisit autrement. Écris-le dans « Décisions prises », avec sa raison.
 
