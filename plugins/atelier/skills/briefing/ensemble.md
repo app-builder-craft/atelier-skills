@@ -1,6 +1,6 @@
 # Faire marcher le web, le mobile et le service ensemble
 
-À lire à chaque briefing. Ces questions se posent au départ, parce qu'y revenir coûte cher : une capacité du téléphone ajoutée après coup demande une nouvelle version, un passage par le magasin d'applications, puis une mise à jour chez chaque personne.
+À lire à chaque briefing. Ces questions se posent au départ : une capacité du téléphone ajoutée après coup demande une nouvelle version, puis une mise à jour chez chaque personne.
 
 Pose-les toi-même, sans attendre que le propriétaire y pense. Chacune porte ta recommandation et sa raison. Regroupe-les dans le même tour. Écris seulement ce qu'il confirme.
 
@@ -51,16 +51,16 @@ Pour chaque oui, demande aussi : que se passe-t-il si la personne **refuse** l'a
 
 ## 4. Qu'est-ce qui doit pouvoir changer sans nouvelle version ?
 
-Le menu, les droits, les données et les textes viennent du service : ils changent tout de suite, dans un écran natif. Pose seulement deux questions.
+Menu, droits, données et textes viennent du service et changent tout de suite, dans un écran natif. Pose deux questions.
 
 1. **Quelles pages doivent changer de forme sans passer par le magasin d'applications ?** S'il y en a une, A2UI est activé.
 2. **Un de ces formulaires doit-il réagir pendant qu'on écrit ?** Un champ qui apparaît, un total, un numéro mis en forme. Si un bouton « Continuer » suffit, c'est non. Sinon, DivKit est activé.
 
-Les deux s'activent dès la première version : plus tard, il en faudra une nouvelle. Écris les réponses dans « Décisions prises ». La connexion, les secrets et ce qui touche au téléphone restent natifs.
+Les deux s'activent dès la première version : plus tard, il en faudra une nouvelle. Écris les réponses dans « Décisions prises ». Connexion et secrets restent natifs.
 
 ## 5. Quelle technologie pour chaque côté ?
 
-Un choix par côté présent, une seule fois par projet. Lis dans le guide de chaque atelier ce qu'il couvre, et ne propose rien d'autre. Recommande d'après l'existant, l'hébergement et les personnes qui maintiendront. Si le projet existe déjà, reprends son choix sans reposer la question.
+Un choix par côté présent, une seule fois par projet. Ne propose que ce que couvre le guide de chaque atelier. Recommande d'après l'existant, l'hébergement et les personnes qui maintiendront. Si le projet existe déjà, garde son choix.
 
 Le propriétaire répond « oui » ou choisit autrement. Écris-le dans « Décisions prises », avec sa raison.
 
