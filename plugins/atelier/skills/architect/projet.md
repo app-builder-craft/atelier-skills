@@ -18,10 +18,24 @@ mon-projet/
 - Chaque côté se construit et se vérifie depuis son dossier, avec ses propres outils. Rien à installer à la racine : corriger le mobile ne demande pas les outils du web.
 - Lis le besoin et le guide de la racine, puis seulement le guide du dossier que tu modifies.
 
+## Créer le projet
+
+Seulement après le oui du propriétaire dans `BESOIN.md`.
+
+1. Dépose `BESOIN.md` seul dans un dossier neuf.
+2. Depuis `atelier-web`, lance `./projet init` avec les choix de « Décisions prises » : site, serveur, nom, relecteur, dépôt GitHub. Ne pose pas de question technique au propriétaire.
+3. Lis le plan affiché, puis relance la même commande avec ce plan.
+4. Règle les pages qui changent sans Google d'après « Décisions prises », dans `mobile/`. Rien d'écrit : laisse-les désactivées.
+5. Prépare pour le propriétaire la commande qui protège `main`. Lui seul la lance.
+
+Le détail des options est dans `docs/agents/projet-reuni.md` d'`atelier-web`. Lis-le, ne le devine pas.
+
+Après la création, `./essayer` ouvre le site et le serveur ensemble sur le poste. Avec `--mobile`, il ajoute un téléphone simulé.
+
 ## Quand le service change
 
 1. Le service exporte son contrat OpenAPI. C'est la seule source.
-2. Le site et l'application le reçoivent par une commande. Ne recopie jamais un contrat à la main, et ne corrige pas une copie.
+2. Le site et l'application le reçoivent par `./synchroniser`. Ne recopie jamais un contrat à la main, et ne corrige pas une copie. `./synchroniser --verifier` dit si tout est à jour.
 3. Regarde ce que le changement casse sur **les deux** écrans, puis corrige-les dans la même suite de travail.
 4. Pense aux téléphones pas encore à jour. Garde le contrat de chaque version Android publiée et compare-le à chaque PR. Une forme déjà utilisée reste servie ; seul le propriétaire décide de la retirer.
 
@@ -43,4 +57,4 @@ Une PR ne change pas à la fois un contrôle et ce qu'il contrôle.
 
 ## Si un atelier refuse
 
-La création dans un seul projet se construit encore dans l'atelier web. S'il refuse un dossier, ne déplace pas de fichiers pour passer : dis-le.
+Ne déplace pas de fichiers et ne modifie pas un contrôle pour passer. Lis la raison, corrige la cause. Si c'est l'atelier qui a tort, dis-le et répare l'atelier.
