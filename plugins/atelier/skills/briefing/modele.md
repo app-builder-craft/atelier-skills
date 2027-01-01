@@ -44,6 +44,7 @@ Les écrans ou les réponses attendus, dans les mots du propriétaire. Le style 
 | Le nom affiché |                |        |
 | Les langues, et celle par défaut | |   |
 | La technologie du site, celle du serveur | |  |
+| L'outil de dessin du site : CSS simple, Tailwind ou Material | | |
 | Les pages mobiles qui changent sans Google, les formulaires qui réagissent | | |
 | Le projet sur GitHub : public ou privé | | |
 | Qui relit et fusionne |         |        |

@@ -40,6 +40,7 @@ L'IA ne construit rien avant ton oui dans `BESOIN.md`.
 - Que doit savoir faire le téléphone : photo, position, micro, scanner, notifications, travail sans réseau ? L'ajouter plus tard demande une nouvelle version chez Google.
 - Quelles pages mobiles doivent pouvoir changer de **forme** sans passer par Google ? Et l'un de leurs formulaires doit-il réagir pendant qu'on écrit ? Réponds dès la première version : après, il en faudra une nouvelle.
 - Que doit dire l'application quand il n'y a plus de réseau, quand une demande est refusée, quand quelqu'un n'a plus un droit ? Ces mots sont à toi.
+- Avec quoi dessiner le site : CSS simple, Tailwind ou Material ? L'IA te recommande, tu choisis. Sur Android, c'est toujours Material de Google.
 - En quelles langues, et laquelle par défaut ? Les messages du serveur et le menu doivent suivre aussi.
 - Le projet sera-t-il public ou privé sur GitHub ? Et qui relira le travail ?
 - Où le site et le serveur seront-ils hébergés, et qui paie ?
@@ -163,7 +164,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 | Photo, position, micro, scanner, notifications | **pas encore possible** : l'atelier refuse ces autorisations, un verrou à ouvrir si ton besoin en demande |
 | Enregistrer sans réseau et envoyer plus tard | **pas encore possible** |
 | Connexion avec un compte Google ; carte, vidéo ou paiement d'un autre site dans le tien | **pas encore possible** |
-| Ajouter une bibliothèque | prêt pour le mobile ; en construction pour le site |
+| Ajouter une bibliothèque, comme Tailwind ou Material | l'IA l'installe dans l'application ; prêt pour le mobile, porte en construction pour le site |
 | Mettre en ligne le site, le serveur et l'application | jamais encore essayé |
 | Application iPhone | non, l'atelier mobile fait seulement Android |
 
