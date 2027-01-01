@@ -26,11 +26,27 @@ Seulement après le oui du propriétaire dans `BESOIN.md`.
 2. Depuis `atelier-web`, lance `./projet init` avec les choix de « Décisions prises » : site, serveur, nom, relecteur, dépôt GitHub. Ne pose pas de question technique au propriétaire.
 3. Lis le plan affiché, puis relance la même commande avec ce plan.
 4. Règle les pages qui changent sans Google d'après « Décisions prises », dans `mobile/`. Rien d'écrit : laisse-les désactivées.
-5. Prépare pour le propriétaire la commande qui protège `main`. Lui seul la lance.
+5. Mets le projet sur GitHub, avec le propriétaire, comme ci-dessous.
 
 Le détail des options est dans `docs/agents/projet-reuni.md` d'`atelier-web`. Lis-le, ne le devine pas.
 
 Après la création, `./essayer` ouvre le site et le serveur ensemble sur le poste. Avec `--mobile`, il ajoute un téléphone simulé.
+
+## Mettre le projet sur GitHub
+
+Le propriétaire seul crée un dépôt et change ses réglages. Donne-lui **une ligne à coller**, qui lance un fichier que tu as préparé, et dis en mots simples ce qu'elle fait.
+
+1. Vérifie toi-même ce qui va partir, sur toutes les branches : aucun secret, aucune donnée réelle, aucune adresse personnelle, aucun chemin du poste.
+2. Première ligne : créer le dépôt avec `gh repo create`, public ou privé selon « Décisions prises », envoyer `main`, donner le droit d'écrire au relecteur.
+3. Ouvre une première PR, pour que `garde` et `Projet` tournent une fois.
+4. Deuxième ligne : protéger `main`, depuis `atelier-web`, avec `bun run protect:main --projet <organisation>/<dépôt>`. Regarde d'abord le résultat de `--dry-run`.
+5. Relis les réglages sur GitHub. Ne dis pas « protégé » avant.
+
+GitHub ne protège un dépôt privé qu'avec une [offre payante](https://docs.github.com/en/get-started/learning-about-github/githubs-plans). Dis-le au briefing, pas le jour de la création.
+
+## Le moteur mobile
+
+C'est une bibliothèque : `mobile/` déclare son numéro. Ne le copie pas et ne le modifie pas depuis l'application. Un défaut se corrige dans `atelier-mobile`, qui publie un nouveau numéro. Lance ensuite `./actualiser-atelier <numéro>` puis `./verifier` dans `mobile/`.
 
 ## Quand le service change
 
