@@ -92,8 +92,6 @@ L'écran affiche un total ou une erreur aussitôt, pour aider. Le serveur refait
 
 ### Un seul projet pour les trois côtés
 
-C'est accepté, et en construction dans les ateliers.
-
 Ton besoin, le site, l'application et le serveur vivent dans un même projet, avec un dossier chacun. Quand le serveur change, le site et l'application reçoivent le changement par une commande, jamais recopié à la main. GitHub vérifie seulement ce qui a été touché, et les trois côtés quand le changement les concerne tous.
 
 Les personnes qui n'ont pas encore mis leur application à jour continuent de s'en servir. Si garder une ancienne version coûte trop cher, c'est toi qui décides de l'arrêter.
@@ -135,7 +133,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 | Menu et droits qui changent tout de suite | prêt, essayé sur le web et un téléphone simulé en même temps |
 | Pages mobiles qui changent sans Google (A2UI) | prêt, essayé par toi sur un vrai téléphone ; messages et lecture à voix haute en cours d'amélioration |
 | DivKit, pour ce que le natif et A2UI ne savent pas faire | prêt, désactivé par défaut ; pas encore essayé sur un vrai téléphone |
-| Un seul projet pour les trois côtés | accepté, en construction |
+| Un seul projet pour les trois côtés | construit et essayé sur ton ordinateur ; pas encore sur un vrai projet GitHub |
 | Une application complète, des trois côtés, depuis un vrai briefing | pas encore essayée |
 | Application iPhone | non, l'atelier mobile fait seulement Android |
 
@@ -157,6 +155,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 1er janvier 2027 | Une seule commande crée le projet avec le site, l'application et le serveur. Dis : « crée le projet à partir de mon besoin ». |
 | 1er janvier 2027 | L'application prévient toujours la personne : pas de réseau, demande refusée, droit retiré. Tes essais l'ont demandé. |
 | 1er janvier 2027 | Le briefing te demande si des pages doivent changer sans Google, et si un formulaire doit réagir pendant qu'on écrit. |
 | 1er janvier 2027 | Une page mobile prévue pour cela peut changer sans passer par Google. |
