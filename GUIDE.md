@@ -116,6 +116,12 @@ Prix lus sur GitHub le 1er janvier 2027. Dans tous les cas, les données et les 
 
 Créer un dépôt et changer ses réglages engage ton compte. L'IA prépare donc la ligne, t'explique ce qu'elle fait, et c'est toi qui la colles, une seule fois par projet.
 
+### L'IA choisit ses outils, l'atelier contrôle
+
+Tu peux demander une bibliothèque par son nom, par exemple Tailwind, Material ou TanStack. L'IA te dit si elle est utile ou si elle répète quelque chose qui existe déjà, puis elle l'installe dans ton application. L'atelier vérifie la licence, les failles et la version.
+
+Rien n'est interdit par principe. Une seule chose est exigée : quand tu retires un droit à quelqu'un, ses données disparaissent, même si l'outil en gardait une copie.
+
 ### Un moteur commun à toutes tes applications Android
 
 Connexion, session, menu, droits et envois sont dans un moteur publié par l'atelier. Chaque application en déclare le numéro. Un défaut se corrige une fois, puis chaque application prend le nouveau numéro et passe par une nouvelle version chez Google. L'IA qui construit une application ne peut pas modifier ce moteur sans que cela se voie.
@@ -186,6 +192,7 @@ Si l'IA dit que c'est fini, demande : « Montre-moi la preuve. » Un contrôle q
 
 | Date | Nouveauté |
 |---|---|
+| 1er janvier 2027 | Tu peux demander une bibliothèque par son nom. L'IA l'installe, l'atelier contrôle. |
 | 1er janvier 2027 | Ton guide dit aussi ce que les ateliers ne savent pas encore faire. |
 | 1er janvier 2027 | Le briefing te demande les langues de l'application. |
 | 1er janvier 2027 | Les contrôles du projet sont essayés sur un vrai GitHub. Une IA ne peut pas affaiblir un contrôle pour faire passer son travail. |

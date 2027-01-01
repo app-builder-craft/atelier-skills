@@ -24,6 +24,14 @@ Pour chacun, vérifie dans cet ordre que le natif puis l'officiel ne suffisent v
 
 Relève ce que de grandes équipes utilisent pour le même besoin, et pour quoi exactement. Dis clairement quand tu n'as trouvé personne.
 
+## Exige un résultat, n'interdis pas un outil
+
+L'IA de l'application choisit et installe ses bibliothèques, sur le site comme sur le mobile. L'atelier fournit la connexion, la session, les droits et les appels au service, et il contrôle la licence, les failles et la version. Aucun outil n'est interdit par son nom.
+
+**Un outil qui garde une copie des données** (TanStack Query, un cache, une base sur le téléphone) répète ce que le moteur fait déjà. Il est déconseillé, sauf si beaucoup d'écrans relisent les mêmes données, ou pour une longue liste qui se charge en défilant. Il est accepté quand cet essai passe : **après un droit retiré ou une déconnexion, plus aucune donnée ne reste, ni à l'écran ni dans la copie.** Le moteur prévient avant le changement : vide la copie à ce moment-là, à un seul endroit.
+
+Les appels passent toujours par le client fourni. L'outil ne connaît ni le jeton ni l'adresse du service.
+
 ## Limite sa place
 
 - Il vit dans une seule partie du projet. Les données, les droits, la session et la navigation ne le connaissent pas.
