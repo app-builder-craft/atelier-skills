@@ -27,7 +27,7 @@ Une ligne par fonction. Écrire « rien » plutôt que laisser vide.
 
 ## Ce que le téléphone utilise
 
-Oui, non ou plus tard, pour chaque capacité : photo ou fichier, position, micro, scanner, notifications, travail sans réseau, empreinte. « Plus tard » demandera une nouvelle version.
+Oui, non ou plus tard, pour chaque capacité : photo ou fichier, position, micro, scanner, notifications, travail sans réseau, empreinte. « Plus tard » demandera une nouvelle version. Pour chaque oui, vérifie que l'atelier sait le faire ; sinon, écris-le dans « Encore ouvert ».
 
 | Capacité | Oui, non, plus tard | Pour quoi faire | Si la personne refuse |
 | -------- | ------------------- | --------------- | --------------------- |
@@ -42,7 +42,9 @@ Les écrans ou les réponses attendus, dans les mots du propriétaire. Le style 
 | Question | Choix du propriétaire | Raison |
 | -------- | --------------------- | ------ |
 | Le nom affiché |                |        |
+| Les langues, et celle par défaut | |   |
 | La technologie du site, celle du serveur | |  |
+| L'outil de dessin du site : CSS simple, Tailwind ou Material | | |
 | Les pages mobiles qui changent sans Google, les formulaires qui réagissent | | |
 | Le projet sur GitHub : public ou privé | | |
 | Qui relit et fusionne |         |        |

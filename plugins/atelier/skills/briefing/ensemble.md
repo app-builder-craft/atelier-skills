@@ -25,7 +25,8 @@ Vérifie ensuite que les trois colonnes se répondent :
 - pour chaque action, sur quels éléments elle est permise et jusqu'à quand : « annuler, jusqu'à la veille, par celui qui a réservé » ;
 - un champ caché par confort et un champ réservé à un droit sont distingués ([qui décide](../architect/service-et-ecrans.md)) ;
 - un changement fait d'un côté se voit de l'autre : dis où, et en combien de temps ;
-- hors ligne, en panne ou sans le droit, dis ce que la personne lit.
+- hors ligne, en panne ou sans le droit, dis ce que la personne lit ;
+- les langues, et celle par défaut, textes du service compris.
 
 ## 3. Quelles capacités du téléphone ?
 
@@ -62,7 +63,7 @@ Les deux s'activent dès la première version : plus tard, il en faudra une nouv
 
 Un choix par côté présent, une seule fois par projet. Ne propose que ce que couvre le guide de chaque atelier. Recommande d'après l'existant, l'hébergement et les personnes qui maintiendront. Si le projet existe déjà, garde son choix.
 
-Le propriétaire répond « oui » ou choisit autrement. Écris-le dans « Décisions prises », avec sa raison.
+Écris sa réponse et sa raison dans « Décisions prises ».
 
 ## C'est fini quand
 
